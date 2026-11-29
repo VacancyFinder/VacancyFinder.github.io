@@ -144,7 +144,9 @@ function shell(content: string): string {
 <main class="container-page w-full flex-1 pb-16 pt-6">${content}</main>
 <footer class="border-t border-slate-200 bg-white text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400"><div class="container-page py-8">
 <p><strong>Rekiya</strong> — the latest job vacancies in Sri Lanka, collected every 3 hours from employers' own career pages. We link to each company's listing and never handle applications.</p>
-<p class="mt-2"><a class="link" href="/jobs/">All jobs</a> · <a class="link" href="/internships/">Internships</a> · <a class="link" href="/companies/">Companies</a> · <a class="link" href="/insights/">Insights</a> · <a class="link" href="/about/">About &amp; FAQ</a> · <a class="link" href="/sitemap.xml">Sitemap</a></p>
+<p class="mt-2"><a class="link" href="/jobs/">All jobs</a> · <a class="link" href="/internships/">Internships</a> · <a class="link" href="/companies/">Companies</a> · <a class="link" href="/insights/">Insights</a> · <a class="link" href="/guides/">Career guides</a> · <a class="link" href="/sitemap.xml">Sitemap</a></p>
+<p class="mt-2"><a class="link" href="/about/">About &amp; FAQ</a> · <a class="link" href="/how-it-works/">How Rekiya works</a> · <a class="link" href="/contact/">Contact us</a> · <a class="link" href="/privacy/">Privacy</a> · <a class="link" href="/terms/">Terms</a></p>
+<p class="mt-2">A product of <a class="link" href="https://falcon-98.github.io">Falcon 98</a></p>
 </div></footer></div>`;
 }
 
@@ -173,6 +175,9 @@ const jobList = (jobs: Job[], name: (s: string) => string) =>
 
 // ---- the document ---------------------------------------------------------------------------------------
 
+export const ADSENSE_CLIENT = "ca-pub-1834282818031674";
+const ADSENSE_SCRIPT = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>`;
+
 export function renderDocument(template: string, siteUrl: string, p: Page, verify: SeoInput["verify"] = {}): string {
   const url = absUrl(siteUrl, p.path);
   const robots = p.noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
@@ -198,6 +203,9 @@ export function renderDocument(template: string, siteUrl: string, p: Page, verif
   if (p.noindex) html = html.replace(/\s*<link\s+rel="canonical"[^>]*>/, "");
   const head = [
     p.head ?? "",
+    // AdSense loads only on real content pages: never on noindex app screens (saved jobs, settings, status), empty
+    // pages or the 404 page, which AdSense treats as "screens without publisher content".
+    p.noindex ? "" : ADSENSE_SCRIPT,
     verify.google ? `<meta name="google-site-verification" content="${esc(verify.google)}" />` : "",
     verify.bing ? `<meta name="msvalidate.01" content="${esc(verify.bing)}" />` : "",
     ...(p.jsonLd ?? []).map((ld) => `<script type="application/ld+json" data-ld="page">${ldJson(ld)}</script>`),

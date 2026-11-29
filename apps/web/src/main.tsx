@@ -7,6 +7,7 @@ import { ToastProvider } from "./components/Toast";
 import { AppStateProvider, useApp } from "./lib/app-state";
 import { DataProvider } from "./lib/data";
 import { isFieldSlug } from "./lib/paths";
+import { EDITORIAL_PAGES } from "./lib/guides";
 import { HOW_IT_WORKS, PRIVACY, TERMS } from "./lib/policies";
 import { Landing, NotFound } from "./pages/Landing";
 import "./index.css";
@@ -62,6 +63,9 @@ createRoot(document.getElementById("root")!).render(
                 <Route path="how-it-works" element={<Policy page={HOW_IT_WORKS} />} />
                 <Route path="privacy" element={<Policy page={PRIVACY} />} />
                 <Route path="terms" element={<Policy page={TERMS} />} />
+                {EDITORIAL_PAGES.map((pg) => (
+                  <Route key={pg.path} path={pg.path.replace(/^\/|\/$/g, "")} element={<Policy page={pg} />} />
+                ))}
                 <Route path="companies" element={<Companies />} />
                 <Route path="companies/:slug" element={<Company />} />
                 <Route path="insights" element={<Insights />} />
