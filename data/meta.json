@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-11-29T04:58:30.719Z",
-  "runDurationMs": 145903,
+  "generatedAt": "2026-11-29T07:58:56.664Z",
+  "runDurationMs": 148379,
   "totals": {
-    "open": 724,
-    "companiesWithJobs": 54,
-    "targets": 56,
+    "open": 744,
+    "companiesWithJobs": 55,
+    "targets": 55,
     "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 32,
     "banking-insurance": 25,
-    "cloud-devops": 60,
+    "cloud-devops": 61,
     "cybersecurity": 18,
-    "data-ai-ml": 70,
+    "data-ai-ml": 74,
     "digital-graphics": 9,
-    "engineering-manufacturing": 67,
-    "finance-accounting": 67,
+    "engineering-manufacturing": 71,
+    "finance-accounting": 69,
     "healthcare": 1,
     "hospitality-tourism": 6,
     "human-resource": 38,
     "legal-compliance": 25,
-    "operations-logistics": 69,
-    "other": 70,
-    "product-project-business": 47,
-    "qa-testing": 22,
+    "operations-logistics": 71,
+    "other": 73,
+    "product-project-business": 49,
+    "qa-testing": 23,
     "sales-marketing": 89,
-    "software-engineering": 123,
+    "software-engineering": 129,
     "ui-ux-design": 4
   },
   "byCompany": {
@@ -42,7 +42,7 @@
     "cargills-ceylon": 2,
     "cargillsceylon": 1,
     "citizens-development-business-finance": 11,
-    "cms": 3,
+    "cms": 2,
     "codegen": 5,
     "codimite": 12,
     "creately": 2,
@@ -53,6 +53,7 @@
     "digiratina-technology-solutions": 12,
     "digital-mobility-solutions-lanka-pickme": 3,
     "eyepax-it-consulting": 3,
+    "gapstars": 9,
     "hayleys-group": 117,
     "ifs": 23,
     "insighture": 8,
@@ -60,7 +61,7 @@
     "kaleris": 2,
     "keells": 30,
     "lseg": 23,
-    "mas-holdings": 123,
+    "mas-holdings": 135,
     "millenniumit-esp": 30,
     "nagarro": 1,
     "national-development-bank": 18,
@@ -85,15 +86,15 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 109,
+    "intern": 114,
     "junior": 57,
-    "lead": 56,
-    "manager": 87,
+    "lead": 59,
+    "manager": 90,
     "mid": 2,
     "principal": 19,
-    "senior": 115,
+    "senior": 121,
     "trainee": 15,
-    "unspecified": 264
+    "unspecified": 267
   },
   "byIndustry": {
     "banking": 19,
@@ -101,7 +102,7 @@
     "diversified": 163,
     "financial-services": 21,
     "hotels-leisure": 2,
-    "technology": 486,
+    "technology": 506,
     "telecommunications": 31
   }
 }
