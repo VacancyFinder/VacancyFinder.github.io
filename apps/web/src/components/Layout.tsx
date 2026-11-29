@@ -244,6 +244,12 @@ export function Layout() {
               Open vacancies from the official career pages of Sri Lankan companies. Rekiya links to each company's own listing — we never
               host or handle applications.
             </p>
+            <p className="mt-2">
+              A product of{" "}
+              <a href="https://falcon-98.github.io" className="font-medium underline" rel="noopener">
+                Falcon 98
+              </a>
+            </p>
             <SyncStatus />
           </div>
           <nav aria-label="Explore">
@@ -274,6 +280,11 @@ export function Layout() {
                   Job market insights
                 </NavLink>
               </li>
+              <li>
+                <NavLink to="/guides/" className="link font-normal">
+                  Career guides
+                </NavLink>
+              </li>
             </ul>
           </nav>
           <nav aria-label="About Rekiya">
@@ -296,6 +307,11 @@ export function Layout() {
                 {" · "}
                 <NavLink to="/terms/" className="link font-normal">
                   Terms
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/contact/" className="link font-normal">
+                  Contact us
                 </NavLink>
               </li>
               <li>

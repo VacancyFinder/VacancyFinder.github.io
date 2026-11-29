@@ -326,6 +326,21 @@ test("SEO: prerendered HTML, sitemap, robots.txt and llms.txt are published", as
   expect(home).toContain('<link rel="canonical" href="https://vacancyfinder.github.io/"');
   expect(home).toContain('<meta name="google-site-verification" content="8yxUGaMetlVc24ha_G0xKeGCbbr0SRW7Rt4HdXPA4TE" />');
   expect(home).toContain("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1834282818031674");
+  expect(home).toContain('<meta name="google-adsense-account" content="ca-pub-1834282818031674" />');
+  // AdSense never loads on screens without publisher content (app-only pages and the 404 page).
+  for (const path of ["/settings/", "/saved/", "/status/", "/onboarding/", "/404.html"]) {
+    const html = await (await request.get(path)).text();
+    expect(html, path).not.toContain("adsbygoogle.js");
+    expect(html, path).toContain("google-adsense-account");
+  }
+  // Original editorial content and a contact page, linked from every page's footer.
+  for (const path of ["/guides/", "/guides/cv-for-jobs-in-sri-lanka/", "/guides/spot-fake-job-offers/", "/contact/"]) {
+    const res = await request.get(path);
+    expect(res.status(), path).toBe(200);
+    expect(await res.text(), path).toContain("adsbygoogle.js");
+  }
+  expect(home).toContain('href="/contact/"');
+  expect(home).toContain('href="/guides/"');
   expect(await (await request.get("/ads.txt")).text()).toContain("google.com, pub-1834282818031674, DIRECT, f08c47fec0942fa0");
   const interns = await (await request.get("/internships/")).text();
   expect(interns).toMatch(/<title>Internships in Sri Lanka \d{4} — /);

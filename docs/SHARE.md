@@ -65,7 +65,7 @@ What makes it different:
 • Straight from the source: every listing links to the employer's own careers page, so you apply directly
 • Always current: jobs are refreshed every 3 hours and closed roles are removed automatically
 • Easy to narrow down: filter by field, company, experience level, remote or hybrid work and date posted
-• Free and private: no account, no ads, and your saved jobs stay on your device
+• Free: no account or sign-up, and your saved jobs stay on your device
 
 Search today's openings: https://vacancyfinder.github.io/
 

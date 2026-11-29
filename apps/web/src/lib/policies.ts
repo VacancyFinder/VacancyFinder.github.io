@@ -2,6 +2,7 @@
  * Trust pages — how Rekiya works, privacy, terms. Plain data shared by the prerenderer (crawlers, AI assistants)
  * and the app, so both always say the same thing. Keep every statement true to how the code actually behaves.
  */
+import { EDITORIAL_PAGES } from "./guides";
 import { SITE_NAME } from "./paths";
 
 /** Mirrors CLOSE_AFTER_MISSED_RUNS (= 2) in packages/crawler/src/pipeline/diff.ts. */
@@ -111,6 +112,7 @@ export const PRIVACY: PolicyPage = {
         "Rekiya shows ads served by Google AdSense to keep the site free. Google and its partners use cookies to serve ads based on your previous visits to this and other websites.",
         "You can opt out of personalised advertising in Google's Ads Settings (https://adssettings.google.com), or opt out of some third-party vendors' cookies at https://www.aboutads.info/choices.",
         "Learn how Google uses information from sites that use its services at https://policies.google.com/technologies/partner-sites.",
+        "Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent before personalised ads are shown, through Google's consent message. Ads are not shown on account-free tool pages such as Saved jobs, Settings and System status.",
       ],
     },
     {
@@ -120,8 +122,8 @@ export const PRIVACY: PolicyPage = {
       ],
     },
     {
-      heading: "Questions",
-      body: [`Open an issue at ${REPORT_URL}.`],
+      heading: "Questions and contact",
+      body: ["See the ways to reach us at https://vacancyfinder.github.io/contact/, or open an issue at " + REPORT_URL + "."],
     },
   ],
 };
@@ -161,4 +163,4 @@ export const TERMS: PolicyPage = {
   ],
 };
 
-export const POLICY_PAGES = [HOW_IT_WORKS, PRIVACY, TERMS];
+export const POLICY_PAGES = [HOW_IT_WORKS, PRIVACY, TERMS, ...EDITORIAL_PAGES];
