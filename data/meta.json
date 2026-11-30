@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-30T14:03:39.210Z",
-  "runDurationMs": 158961,
+  "generatedAt": "2026-11-30T17:04:11.307Z",
+  "runDurationMs": 147977,
   "totals": {
-    "open": 715,
+    "open": 704,
     "companiesWithJobs": 54,
     "targets": 55,
     "targetsOk": 53
   },
   "byField": {
-    "admin-customer-service": 28,
-    "banking-insurance": 23,
-    "cloud-devops": 60,
+    "admin-customer-service": 27,
+    "banking-insurance": 16,
+    "cloud-devops": 59,
     "cybersecurity": 18,
     "data-ai-ml": 73,
     "digital-graphics": 9,
@@ -19,13 +19,13 @@
     "healthcare": 1,
     "hospitality-tourism": 6,
     "human-resource": 37,
-    "legal-compliance": 27,
+    "legal-compliance": 22,
     "operations-logistics": 68,
     "other": 68,
     "product-project-business": 46,
     "qa-testing": 21,
     "sales-marketing": 88,
-    "software-engineering": 130,
+    "software-engineering": 131,
     "ui-ux-design": 4
   },
   "byCompany": {
@@ -59,11 +59,11 @@
     "john-keells-hotels": 2,
     "kaleris": 3,
     "keells": 28,
-    "lseg": 22,
-    "mas-holdings": 124,
+    "lseg": 23,
+    "mas-holdings": 123,
     "millenniumit-esp": 30,
     "nagarro": 1,
-    "national-development-bank": 22,
+    "national-development-bank": 11,
     "octave": 7,
     "orysys": 18,
     "pearson": 9,
@@ -85,18 +85,18 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 106,
-    "junior": 60,
+    "intern": 105,
+    "junior": 58,
     "lead": 61,
-    "manager": 86,
+    "manager": 82,
     "mid": 2,
     "principal": 18,
-    "senior": 116,
+    "senior": 117,
     "trainee": 14,
-    "unspecified": 252
+    "unspecified": 247
   },
   "byIndustry": {
-    "banking": 23,
+    "banking": 12,
     "consumer-goods-retail": 2,
     "diversified": 144,
     "financial-services": 21,
