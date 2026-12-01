@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T11:06:55.627Z",
-  "runDurationMs": 157340,
+  "generatedAt": "2026-12-01T14:07:27.644Z",
+  "runDurationMs": 151507,
   "totals": {
-    "open": 707,
-    "companiesWithJobs": 53,
+    "open": 706,
+    "companiesWithJobs": 52,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 54
   },
   "byField": {
-    "admin-customer-service": 26,
-    "banking-insurance": 24,
+    "admin-customer-service": 25,
+    "banking-insurance": 25,
     "cloud-devops": 57,
     "cybersecurity": 16,
     "data-ai-ml": 74,
@@ -19,13 +19,13 @@
     "healthcare": 1,
     "hospitality-tourism": 4,
     "human-resource": 37,
-    "legal-compliance": 20,
-    "operations-logistics": 65,
+    "legal-compliance": 21,
+    "operations-logistics": 63,
     "other": 71,
     "product-project-business": 45,
     "qa-testing": 23,
-    "sales-marketing": 89,
-    "software-engineering": 130,
+    "sales-marketing": 88,
+    "software-engineering": 129,
     "ui-ux-design": 4
   },
   "byCompany": {
@@ -34,7 +34,6 @@
     "allion-technologies": 1,
     "amazoft": 6,
     "axiata-digital-labs": 22,
-    "bank-of-ceylon": 1,
     "beespoint": 3,
     "brownsgroup": 15,
     "cambio-software-engineering": 2,
@@ -47,7 +46,7 @@
     "creately": 2,
     "creative-software": 1,
     "deloitte-sri-lanka": 14,
-    "dialog": 2,
+    "dialog": 1,
     "dialog-axiata": 24,
     "digiratina-technology-solutions": 12,
     "digital-mobility-solutions-lanka-pickme": 3,
@@ -59,10 +58,10 @@
     "kaleris": 3,
     "keells": 20,
     "lseg": 24,
-    "mas-holdings": 141,
+    "mas-holdings": 140,
     "millenniumit-esp": 30,
     "nagarro": 1,
-    "national-development-bank": 22,
+    "national-development-bank": 24,
     "octave": 7,
     "orysys": 18,
     "pearson": 9,
@@ -84,22 +83,22 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 108,
-    "junior": 58,
+    "intern": 107,
+    "junior": 59,
     "lead": 60,
-    "manager": 82,
+    "manager": 83,
     "mid": 2,
     "principal": 17,
     "senior": 116,
     "trainee": 14,
-    "unspecified": 250
+    "unspecified": 248
   },
   "byIndustry": {
-    "banking": 23,
+    "banking": 25,
     "consumer-goods-retail": 2,
     "diversified": 137,
-    "financial-services": 20,
-    "technology": 500,
+    "financial-services": 19,
+    "technology": 498,
     "telecommunications": 25
   }
 }
