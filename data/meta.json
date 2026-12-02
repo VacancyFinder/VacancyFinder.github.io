@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-02T11:10:47.059Z",
-  "runDurationMs": 269260,
+  "generatedAt": "2026-12-02T14:11:20.476Z",
+  "runDurationMs": 74756,
   "totals": {
-    "open": 623,
+    "open": 624,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 53
   },
   "byField": {
     "admin-customer-service": 22,
-    "banking-insurance": 26,
-    "cloud-devops": 57,
+    "banking-insurance": 27,
+    "cloud-devops": 56,
     "cybersecurity": 16,
     "data-ai-ml": 72,
     "digital-graphics": 10,
@@ -21,10 +21,10 @@
     "human-resource": 24,
     "legal-compliance": 22,
     "operations-logistics": 51,
-    "other": 49,
+    "other": 48,
     "product-project-business": 42,
     "qa-testing": 21,
-    "sales-marketing": 75,
+    "sales-marketing": 76,
     "software-engineering": 121,
     "ui-ux-design": 4
   },
@@ -55,12 +55,12 @@
     "ifs": 24,
     "insighture": 9,
     "kaleris": 3,
-    "keells": 21,
+    "keells": 20,
     "lseg": 22,
-    "mas-holdings": 49,
+    "mas-holdings": 51,
     "millenniumit-esp": 32,
     "nagarro": 1,
-    "national-development-bank": 27,
+    "national-development-bank": 28,
     "octave": 7,
     "orysys": 18,
     "pearson": 9,
@@ -70,7 +70,7 @@
     "senzmate": 24,
     "sri-lanka-telecom": 1,
     "surge-global": 23,
-    "sysco-labs": 47,
+    "sysco-labs": 46,
     "tekgeeks": 3,
     "tgt-global": 1,
     "vallibel-one": 1,
@@ -83,21 +83,21 @@
   },
   "bySeniority": {
     "intern": 68,
-    "junior": 52,
-    "lead": 59,
-    "manager": 87,
+    "junior": 51,
+    "lead": 58,
+    "manager": 88,
     "mid": 2,
     "principal": 17,
-    "senior": 111,
+    "senior": 112,
     "trainee": 13,
-    "unspecified": 214
+    "unspecified": 215
   },
   "byIndustry": {
-    "banking": 28,
+    "banking": 29,
     "consumer-goods-retail": 2,
-    "diversified": 141,
+    "diversified": 140,
     "financial-services": 19,
-    "technology": 408,
+    "technology": 409,
     "telecommunications": 25
   }
 }
