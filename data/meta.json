@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T14:15:24.965Z",
-  "runDurationMs": 75306,
+  "generatedAt": "2026-12-03T17:15:54.995Z",
+  "runDurationMs": 80469,
   "totals": {
-    "open": 634,
+    "open": 633,
     "companiesWithJobs": 51,
     "targets": 55,
     "targetsOk": 50
@@ -23,7 +23,7 @@
     "operations-logistics": 50,
     "other": 51,
     "product-project-business": 44,
-    "qa-testing": 22,
+    "qa-testing": 21,
     "sales-marketing": 76,
     "software-engineering": 120,
     "ui-ux-design": 4
@@ -53,7 +53,7 @@
     "gapstars": 10,
     "hayleys-group": 106,
     "ifs": 24,
-    "insighture": 9,
+    "insighture": 8,
     "kaleris": 3,
     "keells": 22,
     "lseg": 22,
@@ -84,7 +84,7 @@
   "bySeniority": {
     "intern": 64,
     "junior": 48,
-    "lead": 59,
+    "lead": 58,
     "manager": 89,
     "mid": 2,
     "principal": 17,
@@ -97,7 +97,7 @@
     "consumer-goods-retail": 2,
     "diversified": 147,
     "financial-services": 19,
-    "technology": 409,
+    "technology": 408,
     "telecommunications": 26
   }
 }
