@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-03T17:15:54.995Z",
-  "runDurationMs": 80469,
+  "generatedAt": "2026-12-03T20:16:21.739Z",
+  "runDurationMs": 75392,
   "totals": {
-    "open": 633,
+    "open": 631,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 50
+    "targetsOk": 51
   },
   "byField": {
     "admin-customer-service": 25,
-    "banking-insurance": 28,
+    "banking-insurance": 27,
     "cloud-devops": 57,
     "cybersecurity": 16,
     "data-ai-ml": 75,
@@ -19,7 +19,7 @@
     "healthcare": 2,
     "hospitality-tourism": 4,
     "human-resource": 22,
-    "legal-compliance": 23,
+    "legal-compliance": 22,
     "operations-logistics": 50,
     "other": 51,
     "product-project-business": 44,
@@ -60,7 +60,7 @@
     "mas-holdings": 49,
     "millenniumit-esp": 32,
     "nagarro": 1,
-    "national-development-bank": 30,
+    "national-development-bank": 28,
     "octave": 7,
     "orysys": 18,
     "pearson": 9,
@@ -83,9 +83,9 @@
   },
   "bySeniority": {
     "intern": 64,
-    "junior": 48,
+    "junior": 47,
     "lead": 58,
-    "manager": 89,
+    "manager": 88,
     "mid": 2,
     "principal": 17,
     "senior": 120,
@@ -93,7 +93,7 @@
     "unspecified": 222
   },
   "byIndustry": {
-    "banking": 31,
+    "banking": 29,
     "consumer-goods-retail": 2,
     "diversified": 147,
     "financial-services": 19,
