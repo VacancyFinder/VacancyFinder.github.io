@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T14:19:09.188Z",
-  "runDurationMs": 77696,
+  "generatedAt": "2026-12-04T17:19:36.835Z",
+  "runDurationMs": 77993,
   "totals": {
-    "open": 668,
+    "open": 665,
     "companiesWithJobs": 52,
     "targets": 55,
     "targetsOk": 51
@@ -12,20 +12,20 @@
     "banking-insurance": 31,
     "cloud-devops": 59,
     "cybersecurity": 16,
-    "data-ai-ml": 75,
+    "data-ai-ml": 74,
     "digital-graphics": 11,
-    "engineering-manufacturing": 63,
+    "engineering-manufacturing": 62,
     "finance-accounting": 51,
     "healthcare": 2,
     "hospitality-tourism": 4,
     "human-resource": 26,
     "legal-compliance": 23,
     "operations-logistics": 55,
-    "other": 56,
+    "other": 55,
     "product-project-business": 45,
     "qa-testing": 21,
-    "sales-marketing": 89,
-    "software-engineering": 120,
+    "sales-marketing": 88,
+    "software-engineering": 119,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -52,13 +52,13 @@
     "digiratina-technology-solutions": 12,
     "digital-mobility-solutions-lanka-pickme": 3,
     "gapstars": 10,
-    "hayleys-group": 109,
-    "ifs": 23,
+    "hayleys-group": 108,
+    "ifs": 22,
     "insighture": 8,
     "kaleris": 3,
     "keells": 23,
     "lseg": 24,
-    "mas-holdings": 75,
+    "mas-holdings": 74,
     "millenniumit-esp": 32,
     "nagarro": 1,
     "national-development-bank": 30,
@@ -85,21 +85,21 @@
   "bySeniority": {
     "intern": 77,
     "junior": 45,
-    "lead": 58,
+    "lead": 57,
     "manager": 91,
     "mid": 2,
     "principal": 17,
-    "senior": 121,
+    "senior": 120,
     "trainee": 13,
-    "unspecified": 244
+    "unspecified": 243
   },
   "byIndustry": {
     "automotive": 1,
     "banking": 31,
     "consumer-goods-retail": 2,
-    "diversified": 151,
+    "diversified": 150,
     "financial-services": 22,
-    "technology": 434,
+    "technology": 432,
     "telecommunications": 27
   }
 }
