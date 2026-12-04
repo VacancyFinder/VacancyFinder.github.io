@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T11:18:43.780Z",
-  "runDurationMs": 72634,
+  "generatedAt": "2026-12-04T14:19:09.188Z",
+  "runDurationMs": 77696,
   "totals": {
-    "open": 672,
+    "open": 668,
     "companiesWithJobs": 52,
     "targets": 55,
-    "targetsOk": 52
+    "targetsOk": 51
   },
   "byField": {
     "admin-customer-service": 26,
@@ -14,19 +14,19 @@
     "cybersecurity": 16,
     "data-ai-ml": 75,
     "digital-graphics": 11,
-    "engineering-manufacturing": 64,
-    "finance-accounting": 52,
+    "engineering-manufacturing": 63,
+    "finance-accounting": 51,
     "healthcare": 2,
     "hospitality-tourism": 4,
-    "human-resource": 27,
-    "legal-compliance": 22,
-    "operations-logistics": 56,
-    "other": 59,
+    "human-resource": 26,
+    "legal-compliance": 23,
+    "operations-logistics": 55,
+    "other": 56,
     "product-project-business": 45,
     "qa-testing": 21,
-    "sales-marketing": 88,
+    "sales-marketing": 89,
     "software-engineering": 120,
-    "ui-ux-design": 4
+    "ui-ux-design": 3
   },
   "byCompany": {
     "99x": 4,
@@ -53,15 +53,15 @@
     "digital-mobility-solutions-lanka-pickme": 3,
     "gapstars": 10,
     "hayleys-group": 109,
-    "ifs": 24,
+    "ifs": 23,
     "insighture": 8,
     "kaleris": 3,
     "keells": 23,
     "lseg": 24,
-    "mas-holdings": 78,
+    "mas-holdings": 75,
     "millenniumit-esp": 32,
     "nagarro": 1,
-    "national-development-bank": 29,
+    "national-development-bank": 30,
     "octave": 7,
     "orysys": 18,
     "pearson": 9,
@@ -71,7 +71,7 @@
     "senzmate": 24,
     "sri-lanka-telecom": 1,
     "surge-global": 24,
-    "sysco-labs": 47,
+    "sysco-labs": 46,
     "tekgeeks": 3,
     "tgt-global": 1,
     "vallibel-one": 1,
@@ -83,23 +83,23 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 80,
-    "junior": 46,
+    "intern": 77,
+    "junior": 45,
     "lead": 58,
-    "manager": 90,
+    "manager": 91,
     "mid": 2,
     "principal": 17,
-    "senior": 122,
+    "senior": 121,
     "trainee": 13,
     "unspecified": 244
   },
   "byIndustry": {
     "automotive": 1,
-    "banking": 30,
+    "banking": 31,
     "consumer-goods-retail": 2,
     "diversified": 151,
     "financial-services": 22,
-    "technology": 439,
+    "technology": 434,
     "telecommunications": 27
   }
 }
