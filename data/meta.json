@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T08:21:42.536Z",
-  "runDurationMs": 67602,
+  "generatedAt": "2026-12-05T11:22:11.680Z",
+  "runDurationMs": 303156,
   "totals": {
-    "open": 655,
+    "open": 654,
     "companiesWithJobs": 52,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 55
   },
   "byField": {
     "admin-customer-service": 28,
@@ -15,17 +15,17 @@
     "data-ai-ml": 74,
     "digital-graphics": 10,
     "engineering-manufacturing": 62,
-    "finance-accounting": 50,
+    "finance-accounting": 49,
     "healthcare": 2,
     "hospitality-tourism": 4,
     "human-resource": 26,
-    "legal-compliance": 23,
+    "legal-compliance": 22,
     "operations-logistics": 58,
     "other": 51,
     "product-project-business": 45,
     "qa-testing": 21,
     "sales-marketing": 83,
-    "software-engineering": 119,
+    "software-engineering": 118,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -33,7 +33,7 @@
     "abans-finance": 7,
     "allion-technologies": 1,
     "amazoft": 6,
-    "axiata-digital-labs": 24,
+    "axiata-digital-labs": 23,
     "beespoint": 3,
     "brownsgroup": 17,
     "cambio-software-engineering": 2,
@@ -83,7 +83,7 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 78,
+    "intern": 77,
     "junior": 45,
     "lead": 56,
     "manager": 90,
@@ -99,7 +99,7 @@
     "consumer-goods-retail": 2,
     "diversified": 142,
     "financial-services": 22,
-    "technology": 430,
+    "technology": 429,
     "telecommunications": 27
   }
 }
