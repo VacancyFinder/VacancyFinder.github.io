@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T14:29:51.235Z",
-  "runDurationMs": 77671,
+  "generatedAt": "2026-12-07T17:30:17.642Z",
+  "runDurationMs": 243986,
   "totals": {
-    "open": 653,
-    "companiesWithJobs": 54,
+    "open": 656,
+    "companiesWithJobs": 55,
     "targets": 55,
-    "targetsOk": 52
+    "targetsOk": 54
   },
   "byField": {
-    "admin-customer-service": 28,
+    "admin-customer-service": 29,
     "banking-insurance": 32,
-    "cloud-devops": 58,
+    "cloud-devops": 60,
     "cybersecurity": 16,
     "data-ai-ml": 76,
     "digital-graphics": 10,
@@ -21,10 +21,10 @@
     "human-resource": 24,
     "legal-compliance": 24,
     "operations-logistics": 58,
-    "other": 52,
+    "other": 53,
     "product-project-business": 43,
     "qa-testing": 20,
-    "sales-marketing": 86,
+    "sales-marketing": 85,
     "software-engineering": 120,
     "ui-ux-design": 3
   },
@@ -34,6 +34,7 @@
     "allion-technologies": 1,
     "amazoft": 6,
     "axiata-digital-labs": 23,
+    "bank-of-ceylon": 1,
     "beespoint": 3,
     "brownsgroup": 15,
     "cambio-software-engineering": 2,
@@ -59,7 +60,7 @@
     "kaleris": 3,
     "keells": 22,
     "keells-food-products": 1,
-    "lseg": 23,
+    "lseg": 25,
     "mas-holdings": 75,
     "millenniumit-esp": 31,
     "nagarro": 1,
@@ -87,11 +88,11 @@
   "bySeniority": {
     "intern": 77,
     "junior": 43,
-    "lead": 55,
-    "manager": 91,
+    "lead": 56,
+    "manager": 92,
     "mid": 2,
     "principal": 18,
-    "senior": 120,
+    "senior": 121,
     "trainee": 12,
     "unspecified": 235
   },
@@ -102,7 +103,7 @@
     "diversified": 134,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 432,
+    "technology": 435,
     "telecommunications": 29
   }
 }
