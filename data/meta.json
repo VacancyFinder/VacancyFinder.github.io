@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-08T14:33:34.398Z",
-  "runDurationMs": 74160,
+  "generatedAt": "2026-12-08T17:34:00.104Z",
+  "runDurationMs": 248586,
   "totals": {
-    "open": 660,
+    "open": 671,
     "companiesWithJobs": 55,
     "targets": 55,
-    "targetsOk": 53
+    "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 29,
     "banking-insurance": 30,
-    "cloud-devops": 62,
-    "cybersecurity": 17,
-    "data-ai-ml": 74,
+    "cloud-devops": 63,
+    "cybersecurity": 18,
+    "data-ai-ml": 77,
     "digital-graphics": 10,
     "engineering-manufacturing": 64,
-    "finance-accounting": 47,
+    "finance-accounting": 48,
     "hospitality-tourism": 4,
     "human-resource": 25,
-    "legal-compliance": 25,
+    "legal-compliance": 26,
     "operations-logistics": 57,
-    "other": 56,
+    "other": 58,
     "product-project-business": 44,
-    "qa-testing": 20,
+    "qa-testing": 21,
     "sales-marketing": 82,
-    "software-engineering": 120,
+    "software-engineering": 123,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -57,7 +57,7 @@
     "ifs": 22,
     "insighture": 8,
     "kaleris": 3,
-    "keells": 26,
+    "keells": 27,
     "keells-food-products": 1,
     "lseg": 25,
     "mas-holdings": 74,
@@ -72,7 +72,7 @@
     "rootcode": 2,
     "senzmate": 24,
     "sri-lanka-telecom": 1,
-    "surge-global": 24,
+    "surge-global": 34,
     "sysco-labs": 47,
     "tekgeeks": 3,
     "tgt-global": 1,
@@ -87,22 +87,22 @@
   "bySeniority": {
     "intern": 81,
     "junior": 35,
-    "lead": 55,
+    "lead": 56,
     "manager": 94,
     "mid": 2,
     "principal": 18,
     "senior": 125,
     "trainee": 12,
-    "unspecified": 238
+    "unspecified": 248
   },
   "byIndustry": {
     "automotive": 1,
     "banking": 31,
     "consumer-goods-retail": 2,
-    "diversified": 140,
+    "diversified": 141,
     "financial-services": 20,
     "food-beverage-tobacco": 1,
-    "technology": 436,
+    "technology": 446,
     "telecommunications": 29
   }
 }
