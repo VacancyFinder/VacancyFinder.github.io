@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-09T23:38:52.706Z",
-  "runDurationMs": 293370,
+  "generatedAt": "2026-12-10T02:39:26.051Z",
+  "runDurationMs": 69890,
   "totals": {
-    "open": 661,
+    "open": 655,
     "companiesWithJobs": 55,
     "targets": 55,
-    "targetsOk": 52
+    "targetsOk": 54
   },
   "byField": {
-    "admin-customer-service": 29,
-    "banking-insurance": 28,
-    "cloud-devops": 58,
+    "admin-customer-service": 28,
+    "banking-insurance": 22,
+    "cloud-devops": 56,
     "cybersecurity": 21,
     "data-ai-ml": 77,
-    "digital-graphics": 9,
+    "digital-graphics": 10,
     "engineering-manufacturing": 61,
-    "finance-accounting": 49,
+    "finance-accounting": 48,
     "healthcare": 2,
     "hospitality-tourism": 4,
     "human-resource": 24,
     "legal-compliance": 24,
     "operations-logistics": 59,
     "other": 63,
-    "product-project-business": 43,
+    "product-project-business": 42,
     "qa-testing": 21,
     "sales-marketing": 78,
     "software-engineering": 122,
@@ -43,7 +43,7 @@
     "cargillsceylon": 1,
     "citizens-development-business-finance": 10,
     "cms": 2,
-    "codimite": 12,
+    "codimite": 13,
     "creately": 2,
     "creative-software": 1,
     "deloitte-sri-lanka": 16,
@@ -64,7 +64,7 @@
     "mas-holdings": 74,
     "millenniumit-esp": 39,
     "nagarro": 1,
-    "national-development-bank": 26,
+    "national-development-bank": 19,
     "octave": 7,
     "orysys": 18,
     "pearson": 9,
@@ -86,24 +86,24 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 79,
-    "junior": 37,
+    "intern": 78,
+    "junior": 36,
     "lead": 58,
-    "manager": 88,
+    "manager": 87,
     "mid": 2,
     "principal": 17,
     "senior": 122,
     "trainee": 12,
-    "unspecified": 246
+    "unspecified": 243
   },
   "byIndustry": {
     "automotive": 1,
-    "banking": 27,
+    "banking": 20,
     "consumer-goods-retail": 2,
     "diversified": 136,
     "financial-services": 20,
     "food-beverage-tobacco": 1,
-    "technology": 445,
+    "technology": 446,
     "telecommunications": 29
   }
 }
