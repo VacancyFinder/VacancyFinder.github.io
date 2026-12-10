@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-10T11:40:47.970Z",
-  "runDurationMs": 199558,
+  "generatedAt": "2026-12-10T14:41:18.674Z",
+  "runDurationMs": 75883,
   "totals": {
-    "open": 698,
+    "open": 694,
     "companiesWithJobs": 55,
     "targets": 55,
     "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 33,
-    "banking-insurance": 31,
+    "banking-insurance": 30,
     "cloud-devops": 63,
     "cybersecurity": 23,
     "data-ai-ml": 78,
-    "digital-graphics": 11,
+    "digital-graphics": 10,
     "engineering-manufacturing": 62,
     "finance-accounting": 54,
     "healthcare": 2,
@@ -21,10 +21,10 @@
     "human-resource": 30,
     "legal-compliance": 24,
     "operations-logistics": 67,
-    "other": 70,
+    "other": 69,
     "product-project-business": 45,
     "qa-testing": 20,
-    "sales-marketing": 83,
+    "sales-marketing": 81,
     "software-engineering": 122,
     "ui-ux-design": 3
   },
@@ -58,10 +58,10 @@
     "ifs": 24,
     "insighture": 8,
     "kaleris": 1,
-    "keells": 30,
+    "keells": 29,
     "keells-food-products": 1,
     "lseg": 23,
-    "mas-holdings": 102,
+    "mas-holdings": 99,
     "millenniumit-esp": 41,
     "nagarro": 1,
     "national-development-bank": 28,
@@ -86,24 +86,24 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 91,
+    "intern": 89,
     "junior": 45,
     "lead": 57,
-    "manager": 92,
+    "manager": 91,
     "mid": 1,
     "principal": 16,
     "senior": 123,
     "trainee": 12,
-    "unspecified": 261
+    "unspecified": 260
   },
   "byIndustry": {
     "automotive": 1,
     "banking": 29,
     "consumer-goods-retail": 2,
-    "diversified": 141,
+    "diversified": 140,
     "financial-services": 20,
     "food-beverage-tobacco": 1,
-    "technology": 476,
+    "technology": 473,
     "telecommunications": 28
   }
 }
