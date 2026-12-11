@@ -20,11 +20,11 @@
     "companies": [
       "99x"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
-    "jobCount": 4,
+    "jobCount": 5,
     "suspect": false
   },
   "abansfinance-lk-careers": {
@@ -34,8 +34,8 @@
     "companies": [
       "abans-finance"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 7,
@@ -134,8 +134,8 @@
     "companies": [
       "allion-technologies"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 1,
@@ -148,8 +148,8 @@
     "companies": [
       "amazoft"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 6,
@@ -204,10 +204,10 @@
     "companies": [
       "beespoint"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
     "lastSuccessAt": "2026-12-10T23:42:44.112Z",
-    "lastError": null,
-    "consecutiveFailures": 0,
+    "lastError": "HTTP 403 for https://www.beespoint.com/company/career.php",
+    "consecutiveFailures": 1,
     "jobCount": 3,
     "suspect": false
   },
@@ -246,10 +246,10 @@
     "companies": [
       "bank-of-ceylon"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T02:39:26.051Z",
-    "lastError": "HTTP 403 for https://www.boc.lk/careers",
-    "consecutiveFailures": 7,
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
+    "lastError": null,
+    "consecutiveFailures": 0,
     "jobCount": 1,
     "suspect": false
   },
@@ -262,8 +262,8 @@
       "browns-beach-hotels",
       "browns-investments"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 15,
@@ -290,8 +290,8 @@
     "companies": [
       "ascentic"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 0,
@@ -304,8 +304,8 @@
     "companies": [
       "cambio-software-engineering"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 3,
@@ -318,8 +318,8 @@
     "companies": [
       "axiata-digital-labs"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 20,
@@ -332,8 +332,8 @@
     "companies": [
       "creately"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 2,
@@ -346,8 +346,8 @@
     "companies": [
       "millenniumit-esp"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 41,
@@ -360,8 +360,8 @@
     "companies": [
       "ifs"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 23,
@@ -374,8 +374,8 @@
     "companies": [
       "nagarro"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 1,
@@ -388,8 +388,8 @@
     "companies": [
       "tgt-global"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 1,
@@ -402,8 +402,8 @@
     "companies": [
       "zyner-io"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 6,
@@ -417,8 +417,8 @@
       "c-t-holdings",
       "cargills-ceylon"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 3,
@@ -431,8 +431,8 @@
     "companies": [
       "citizens-development-business-finance"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 10,
@@ -473,8 +473,8 @@
     "companies": [
       "wso2"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 4,
@@ -487,8 +487,8 @@
     "companies": [
       "cms"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 2,
@@ -501,8 +501,8 @@
     "companies": [
       "codegen"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 0,
@@ -515,10 +515,10 @@
     "companies": [
       "codimite"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T14:41:18.674Z",
-    "lastError": "HTTP 422 for https://codimite.ai/careers/",
-    "consecutiveFailures": 3,
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
+    "lastError": null,
+    "consecutiveFailures": 0,
     "jobCount": 13,
     "suspect": false
   },
@@ -529,8 +529,8 @@
     "companies": [
       "creative-software"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 1,
@@ -544,8 +544,8 @@
       "dialog-axiata",
       "dialog-finance"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 27,
@@ -558,8 +558,8 @@
     "companies": [
       "digiratina-technology-solutions"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 12,
@@ -586,8 +586,8 @@
     "companies": [
       "diesel-and-motor-engineering"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 1,
@@ -642,8 +642,8 @@
     "companies": [
       "eyepax-it-consulting"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 1,
@@ -670,8 +670,8 @@
     "companies": [
       "gapstars"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 8,
@@ -702,8 +702,8 @@
       "hayleys-fibre",
       "hayleys-leisure"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 92,
@@ -716,8 +716,8 @@
     "companies": [
       "pearson"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 7,
@@ -800,8 +800,8 @@
     "companies": [
       "innodata"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 0,
@@ -814,8 +814,8 @@
     "companies": [
       "insighture"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 8,
@@ -856,10 +856,10 @@
     "companies": [
       "kaleris"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
     "lastSuccessAt": "2026-12-10T23:42:44.112Z",
-    "lastError": null,
-    "consecutiveFailures": 0,
+    "lastError": "HTTP 429 for https://kaleris.wd501.myworkdayjobs.com/wday/cxs/kaleris/kaleris_careers/jobs",
+    "consecutiveFailures": 1,
     "jobCount": 1,
     "suspect": false
   },
@@ -874,8 +874,8 @@
       "john-keells-holdings",
       "keells-food-products"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 30,
@@ -888,8 +888,8 @@
     "companies": [
       "lanka-ioc"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 0,
@@ -916,10 +916,10 @@
     "companies": [
       "lseg"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
     "lastSuccessAt": "2026-12-10T20:42:18.448Z",
     "lastError": "HTTP 429 for https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs",
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 2,
     "jobCount": 28,
     "suspect": false
   },
@@ -930,8 +930,8 @@
     "companies": [
       "mas-holdings"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 99,
@@ -986,8 +986,8 @@
     "companies": [
       "national-development-bank"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 24,
@@ -1014,10 +1014,10 @@
     "companies": [
       "orysys"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
     "lastSuccessAt": "2026-12-10T23:42:44.112Z",
-    "lastError": null,
-    "consecutiveFailures": 0,
+    "lastError": "robots.txt: robots.txt disallows https://orysys.com/careers/",
+    "consecutiveFailures": 1,
     "jobCount": 18,
     "suspect": false
   },
@@ -1042,8 +1042,8 @@
     "companies": [
       "petdesk"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 1,
@@ -1056,8 +1056,8 @@
     "companies": [
       "digital-mobility-solutions-lanka-pickme"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 3,
@@ -1070,8 +1070,8 @@
     "companies": [
       "platned"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 9,
@@ -1112,8 +1112,8 @@
     "companies": [
       "rootcode"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 3,
@@ -1140,8 +1140,8 @@
     "companies": [
       "senzmate"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 24,
@@ -1182,8 +1182,8 @@
     "companies": [
       "sri-lanka-telecom"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 1,
@@ -1213,8 +1213,8 @@
     "companies": [
       "deloitte-sri-lanka"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 13,
@@ -1255,8 +1255,8 @@
     "companies": [
       "surge-global"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 35,
@@ -1283,8 +1283,8 @@
     "companies": [
       "tekgeeks"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 3,
@@ -1311,8 +1311,8 @@
     "companies": [
       "vallibel-one"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 1,
@@ -1339,8 +1339,8 @@
     "companies": [
       "vitalhub"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 5,
@@ -1353,8 +1353,8 @@
     "companies": [
       "sysco-labs"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 42,
@@ -1395,8 +1395,8 @@
     "companies": [
       "xeynergy"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 7,
@@ -1423,8 +1423,8 @@
     "companies": [
       "xitricon"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 5,
@@ -1451,8 +1451,8 @@
     "companies": [
       "zillione"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 3,
@@ -1465,8 +1465,8 @@
     "companies": [
       "zone24x7"
     ],
-    "lastRunAt": "2026-12-10T23:42:44.112Z",
-    "lastSuccessAt": "2026-12-10T23:42:44.112Z",
+    "lastRunAt": "2026-12-11T02:43:12.045Z",
+    "lastSuccessAt": "2026-12-11T02:43:12.045Z",
     "lastError": null,
     "consecutiveFailures": 0,
     "jobCount": 0,

@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-10T23:42:44.112Z",
-  "runDurationMs": 74720,
+  "generatedAt": "2026-12-11T02:43:12.045Z",
+  "runDurationMs": 232219,
   "totals": {
-    "open": 686,
+    "open": 687,
     "companiesWithJobs": 55,
     "targets": 55,
-    "targetsOk": 52
+    "targetsOk": 51
   },
   "byField": {
     "admin-customer-service": 33,
     "banking-insurance": 28,
-    "cloud-devops": 63,
+    "cloud-devops": 64,
     "cybersecurity": 23,
     "data-ai-ml": 77,
     "digital-graphics": 9,
@@ -20,16 +20,16 @@
     "hospitality-tourism": 4,
     "human-resource": 31,
     "legal-compliance": 22,
-    "operations-logistics": 67,
+    "operations-logistics": 68,
     "other": 66,
     "product-project-business": 43,
     "qa-testing": 20,
     "sales-marketing": 79,
-    "software-engineering": 122,
+    "software-engineering": 123,
     "ui-ux-design": 3
   },
   "byCompany": {
-    "99x": 4,
+    "99x": 5,
     "abans-finance": 7,
     "allion-technologies": 1,
     "amazoft": 6,
@@ -88,7 +88,7 @@
   "bySeniority": {
     "intern": 89,
     "junior": 45,
-    "lead": 57,
+    "lead": 58,
     "manager": 88,
     "mid": 1,
     "principal": 16,
@@ -103,7 +103,7 @@
     "diversified": 138,
     "financial-services": 20,
     "food-beverage-tobacco": 1,
-    "technology": 474,
+    "technology": 475,
     "telecommunications": 25
   }
 }
