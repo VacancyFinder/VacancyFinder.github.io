@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T17:45:47.253Z",
-  "runDurationMs": 75269,
+  "generatedAt": "2026-12-11T20:46:15.629Z",
+  "runDurationMs": 77872,
   "totals": {
     "open": 670,
     "companiesWithJobs": 55,
@@ -14,7 +14,7 @@
     "cybersecurity": 23,
     "data-ai-ml": 77,
     "digital-graphics": 8,
-    "engineering-manufacturing": 59,
+    "engineering-manufacturing": 60,
     "finance-accounting": 57,
     "healthcare": 2,
     "hospitality-tourism": 4,
@@ -25,11 +25,11 @@
     "product-project-business": 40,
     "qa-testing": 21,
     "sales-marketing": 74,
-    "software-engineering": 121,
+    "software-engineering": 120,
     "ui-ux-design": 3
   },
   "byCompany": {
-    "99x": 5,
+    "99x": 4,
     "abans-finance": 7,
     "allion-technologies": 1,
     "amazoft": 6,
@@ -61,7 +61,7 @@
     "keells": 34,
     "keells-food-products": 1,
     "lseg": 28,
-    "mas-holdings": 74,
+    "mas-holdings": 75,
     "millenniumit-esp": 39,
     "nagarro": 1,
     "national-development-bank": 22,
@@ -88,13 +88,13 @@
   "bySeniority": {
     "intern": 76,
     "junior": 41,
-    "lead": 59,
+    "lead": 58,
     "manager": 96,
     "mid": 1,
     "principal": 15,
     "senior": 120,
     "trainee": 12,
-    "unspecified": 250
+    "unspecified": 251
   },
   "byIndustry": {
     "automotive": 1,
