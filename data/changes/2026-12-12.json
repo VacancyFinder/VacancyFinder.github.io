@@ -22,5 +22,29 @@
       }
     ],
     "closed": []
+  },
+  {
+    "at": "2026-12-12T05:47:34.194Z",
+    "added": [],
+    "closed": [
+      {
+        "id": "615f513d9e6b19e694dd2686c7c8323b0f0a1a5f",
+        "title": "3D Designer",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22402"
+      },
+      {
+        "id": "cfcc6e3ad6bcf0661dda657cf98c7fdb818357ed",
+        "title": "Deputy General Manager - Manufacturing Operations",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22366"
+      },
+      {
+        "id": "724c66998ea4f12c3e902984bdbb04dc5c935dad",
+        "title": "Intern - Planning",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22052"
+      }
+    ]
   }
 ]
