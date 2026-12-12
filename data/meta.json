@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T23:46:42.205Z",
-  "runDurationMs": 75611,
+  "generatedAt": "2026-12-12T02:47:11.179Z",
+  "runDurationMs": 75107,
   "totals": {
-    "open": 674,
+    "open": 677,
     "companiesWithJobs": 55,
     "targets": 55,
     "targetsOk": 52
@@ -14,17 +14,17 @@
     "cybersecurity": 23,
     "data-ai-ml": 77,
     "digital-graphics": 8,
-    "engineering-manufacturing": 59,
+    "engineering-manufacturing": 60,
     "finance-accounting": 58,
     "healthcare": 2,
     "hospitality-tourism": 4,
     "human-resource": 24,
-    "legal-compliance": 23,
+    "legal-compliance": 24,
     "operations-logistics": 62,
     "other": 61,
     "product-project-business": 41,
     "qa-testing": 21,
-    "sales-marketing": 74,
+    "sales-marketing": 76,
     "software-engineering": 121,
     "ui-ux-design": 3
   },
@@ -61,7 +61,7 @@
     "keells": 32,
     "keells-food-products": 1,
     "lseg": 28,
-    "mas-holdings": 74,
+    "mas-holdings": 77,
     "millenniumit-esp": 39,
     "nagarro": 1,
     "national-development-bank": 28,
@@ -86,7 +86,7 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 76,
+    "intern": 78,
     "junior": 41,
     "lead": 59,
     "manager": 98,
@@ -94,7 +94,7 @@
     "principal": 15,
     "senior": 120,
     "trainee": 12,
-    "unspecified": 252
+    "unspecified": 253
   },
   "byIndustry": {
     "automotive": 1,
@@ -103,7 +103,7 @@
     "diversified": 145,
     "financial-services": 20,
     "food-beverage-tobacco": 1,
-    "technology": 449,
+    "technology": 452,
     "telecommunications": 27
   }
 }
