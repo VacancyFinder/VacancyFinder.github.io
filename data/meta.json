@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-14T17:56:27.623Z",
-  "runDurationMs": 242166,
+  "generatedAt": "2026-12-14T20:56:55.610Z",
+  "runDurationMs": 74716,
   "totals": {
     "open": 716,
     "companiesWithJobs": 54,
     "targets": 55,
-    "targetsOk": 54
+    "targetsOk": 53
   },
   "byField": {
     "admin-customer-service": 34,
-    "banking-insurance": 36,
+    "banking-insurance": 35,
     "cloud-devops": 64,
     "cybersecurity": 23,
     "data-ai-ml": 75,
@@ -24,7 +24,7 @@
     "other": 77,
     "product-project-business": 42,
     "qa-testing": 23,
-    "sales-marketing": 82,
+    "sales-marketing": 83,
     "software-engineering": 122,
     "ui-ux-design": 3
   },
@@ -46,7 +46,7 @@
     "codimite": 13,
     "creately": 2,
     "creative-software": 1,
-    "deloitte-sri-lanka": 15,
+    "deloitte-sri-lanka": 16,
     "dialog": 4,
     "dialog-axiata": 28,
     "diesel-and-motor-engineering": 1,
@@ -63,7 +63,7 @@
     "mas-holdings": 100,
     "millenniumit-esp": 40,
     "nagarro": 1,
-    "national-development-bank": 34,
+    "national-development-bank": 33,
     "octave": 7,
     "orysys": 18,
     "pearson": 7,
@@ -85,10 +85,10 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 92,
+    "intern": 93,
     "junior": 46,
     "lead": 60,
-    "manager": 102,
+    "manager": 101,
     "mid": 1,
     "principal": 16,
     "senior": 121,
@@ -97,12 +97,12 @@
   },
   "byIndustry": {
     "automotive": 1,
-    "banking": 35,
+    "banking": 34,
     "consumer-goods-retail": 2,
     "diversified": 147,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 480,
+    "technology": 481,
     "telecommunications": 29
   }
 }
