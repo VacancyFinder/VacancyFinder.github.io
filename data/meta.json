@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T14:59:39.299Z",
-  "runDurationMs": 80175,
+  "generatedAt": "2026-12-15T18:00:04.306Z",
+  "runDurationMs": 81267,
   "totals": {
-    "open": 760,
+    "open": 762,
     "companiesWithJobs": 54,
     "targets": 55,
-    "targetsOk": 53
+    "targetsOk": 51
   },
   "byField": {
     "admin-customer-service": 35,
@@ -21,8 +21,8 @@
     "legal-compliance": 27,
     "operations-logistics": 72,
     "other": 83,
-    "product-project-business": 41,
-    "qa-testing": 22,
+    "product-project-business": 42,
+    "qa-testing": 23,
     "sales-marketing": 96,
     "software-engineering": 120,
     "ui-ux-design": 3
@@ -72,7 +72,7 @@
     "senzmate": 24,
     "sri-lanka-telecom": 1,
     "surge-global": 36,
-    "sysco-labs": 42,
+    "sysco-labs": 44,
     "tekgeeks": 3,
     "tgt-global": 1,
     "vallibel-one": 1,
@@ -84,7 +84,7 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 113,
+    "intern": 115,
     "junior": 53,
     "lead": 59,
     "manager": 104,
@@ -101,7 +101,7 @@
     "diversified": 146,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 520,
+    "technology": 522,
     "telecommunications": 28
   }
 }
