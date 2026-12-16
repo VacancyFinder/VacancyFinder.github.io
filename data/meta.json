@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-16T17:54:12.780Z",
-  "runDurationMs": 277009,
+  "generatedAt": "2026-12-16T20:54:37.221Z",
+  "runDurationMs": 81720,
   "totals": {
-    "open": 762,
+    "open": 758,
     "companiesWithJobs": 54,
     "targets": 55,
-    "targetsOk": 52
+    "targetsOk": 51
   },
   "byField": {
-    "admin-customer-service": 31,
+    "admin-customer-service": 30,
     "banking-insurance": 36,
     "cloud-devops": 61,
     "cybersecurity": 24,
     "data-ai-ml": 77,
     "digital-graphics": 7,
-    "engineering-manufacturing": 71,
+    "engineering-manufacturing": 70,
     "finance-accounting": 60,
     "healthcare": 1,
     "hospitality-tourism": 5,
     "human-resource": 37,
-    "legal-compliance": 24,
-    "operations-logistics": 70,
+    "legal-compliance": 23,
+    "operations-logistics": 69,
     "other": 85,
     "product-project-business": 43,
-    "qa-testing": 25,
+    "qa-testing": 24,
     "sales-marketing": 95,
     "software-engineering": 120,
     "ui-ux-design": 3
@@ -60,10 +60,10 @@
     "keells": 37,
     "keells-food-products": 1,
     "lseg": 23,
-    "mas-holdings": 143,
+    "mas-holdings": 142,
     "millenniumit-esp": 40,
     "nagarro": 1,
-    "national-development-bank": 34,
+    "national-development-bank": 33,
     "octave": 7,
     "orysys": 11,
     "pearson": 7,
@@ -73,7 +73,7 @@
     "senzmate": 24,
     "sri-lanka-telecom": 1,
     "surge-global": 36,
-    "sysco-labs": 44,
+    "sysco-labs": 42,
     "tekgeeks": 3,
     "tgt-global": 1,
     "vallibel-one": 1,
@@ -85,24 +85,24 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 115,
+    "intern": 113,
     "junior": 52,
     "lead": 59,
-    "manager": 107,
+    "manager": 106,
     "mid": 1,
     "principal": 17,
     "senior": 129,
     "trainee": 11,
-    "unspecified": 271
+    "unspecified": 270
   },
   "byIndustry": {
     "automotive": 3,
-    "banking": 35,
+    "banking": 34,
     "consumer-goods-retail": 2,
     "diversified": 151,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 521,
+    "technology": 518,
     "telecommunications": 28
   }
 }
