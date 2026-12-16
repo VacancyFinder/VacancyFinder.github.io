@@ -673,5 +673,108 @@
         "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21919"
       }
     ]
+  },
+  {
+    "at": "2026-12-16T12:03:17.331Z",
+    "added": [
+      {
+        "id": "21f3b8ffb6169142bb8480cc5647ba471d1234f6",
+        "title": "Partner Center Administrator",
+        "company": "ifs",
+        "url": "https://jobs.smartrecruiters.com/IFS1/744000167407529-partner-center-administrator"
+      },
+      {
+        "id": "ecb06bdba7c17c7203561e35a9acc93eb0d981ba",
+        "title": "Manager - Marketing",
+        "company": "keells",
+        "url": "https://careers.keells.com/job/Colombo-Manager-Marketing/1371771266/"
+      },
+      {
+        "id": "622ad364ee91297d471444208442707e5d208a2f",
+        "title": "Intern - Merchandising",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22496"
+      },
+      {
+        "id": "6a4933e74fe8bf62167568818d0531d2a9388d85",
+        "title": "Intern - Merchandising",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22507"
+      },
+      {
+        "id": "ba04d32279f6be9d0811a311796441e7088e818d",
+        "title": "Executive - Material Quality Assurance",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22512"
+      },
+      {
+        "id": "84e69347f2d7fde38f828f5afa6fa139b995bbf8",
+        "title": "Assistant - Consumption",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22513"
+      },
+      {
+        "id": "265f3c81d21dbbb0e4d193b2c83efbe8910dee8f",
+        "title": "Intern - Lean Enterprise",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22521"
+      },
+      {
+        "id": "079186dbb236d557c3e4a0cbd3488dc45ee27935",
+        "title": "Executive - Quality Assurance",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22528"
+      },
+      {
+        "id": "face377db0f3b0a994b39f82ddca85d909c53146",
+        "title": "Intern - Material Development",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22531"
+      },
+      {
+        "id": "206f4a97e690f56051c619616aa63d6d6238e51a",
+        "title": "Assistant - Merchandising",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22534"
+      },
+      {
+        "id": "fb42e85376063eb6b51f92f5c1fdd0d432dc9c84",
+        "title": "Director - Quality",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22536"
+      },
+      {
+        "id": "c32d8dcf29647f01ddf5f06129c8cf61832bcd22",
+        "title": "Senior Deputy Manager / Manager - Transaction Banking Sales",
+        "company": "national-development-bank",
+        "url": "https://app.mihcm.com/CareerPortal/Careers?q=w3AftNHht3c1v3Zb5ip9vw%3D%3D&lang=En#job-vacant-2875130"
+      }
+    ],
+    "closed": [
+      {
+        "id": "a9c186b1f60f9258e880a0011976f452982c7dcf",
+        "title": "Intern - Merchandising",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22300"
+      },
+      {
+        "id": "fb559b7522fdd2e1047e2a2836f0771f571c82c2",
+        "title": "Intern - Production",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22320"
+      },
+      {
+        "id": "5d0d62294d5f1d27fe09ed48b0ddccc51b7b6e43",
+        "title": "Officer - Regional Operations",
+        "company": "keells",
+        "url": "https://careers.keells.com/UnionAssurance/job/Maharagama-Officer-Regional-Operations/1371069966/"
+      },
+      {
+        "id": "347422fa5424283e79eac4d94077698bf189525a",
+        "title": "Intern - Workforce Management",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21985"
+      }
+    ]
   }
 ]
