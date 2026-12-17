@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-17T08:51:07.813Z",
-  "runDurationMs": 75862,
+  "generatedAt": "2026-12-17T11:51:38.100Z",
+  "runDurationMs": 215357,
   "totals": {
-    "open": 767,
+    "open": 769,
     "companiesWithJobs": 54,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 31,
     "banking-insurance": 36,
-    "cloud-devops": 62,
+    "cloud-devops": 64,
     "cybersecurity": 23,
     "data-ai-ml": 77,
     "digital-graphics": 8,
@@ -20,12 +20,12 @@
     "hospitality-tourism": 5,
     "human-resource": 36,
     "legal-compliance": 23,
-    "operations-logistics": 69,
+    "operations-logistics": 70,
     "other": 88,
-    "product-project-business": 44,
-    "qa-testing": 26,
+    "product-project-business": 45,
+    "qa-testing": 24,
     "sales-marketing": 97,
-    "software-engineering": 121,
+    "software-engineering": 122,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -53,14 +53,14 @@
     "digiratina-technology-solutions": 12,
     "digital-mobility-solutions-lanka-pickme": 8,
     "gapstars": 6,
-    "hayleys-group": 102,
+    "hayleys-group": 103,
     "ifs": 25,
     "insighture": 8,
     "kaleris": 1,
     "keells": 37,
     "keells-food-products": 1,
     "lseg": 23,
-    "mas-holdings": 146,
+    "mas-holdings": 147,
     "millenniumit-esp": 39,
     "nagarro": 1,
     "national-development-bank": 32,
@@ -73,9 +73,9 @@
     "senzmate": 24,
     "sri-lanka-telecom": 1,
     "surge-global": 36,
-    "sysco-labs": 44,
+    "sysco-labs": 43,
     "tekgeeks": 3,
-    "tgt-global": 1,
+    "tgt-global": 2,
     "vallibel-one": 1,
     "vitalhub": 5,
     "wso2": 5,
@@ -85,24 +85,24 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 113,
-    "junior": 53,
+    "intern": 112,
+    "junior": 52,
     "lead": 59,
-    "manager": 106,
+    "manager": 107,
     "mid": 1,
     "principal": 17,
-    "senior": 133,
+    "senior": 135,
     "trainee": 11,
-    "unspecified": 274
+    "unspecified": 275
   },
   "byIndustry": {
     "automotive": 2,
     "banking": 33,
     "consumer-goods-retail": 2,
-    "diversified": 155,
+    "diversified": 156,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 525,
+    "technology": 526,
     "telecommunications": 28
   }
 }
