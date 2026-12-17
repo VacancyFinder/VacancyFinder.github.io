@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T20:53:20.237Z",
-  "runDurationMs": 77403,
+  "generatedAt": "2026-12-17T23:53:31.817Z",
+  "runDurationMs": 230730,
   "totals": {
-    "open": 768,
+    "open": 762,
     "companiesWithJobs": 54,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 53
   },
   "byField": {
     "admin-customer-service": 31,
@@ -14,17 +14,17 @@
     "cybersecurity": 23,
     "data-ai-ml": 77,
     "digital-graphics": 8,
-    "engineering-manufacturing": 67,
-    "finance-accounting": 61,
+    "engineering-manufacturing": 66,
+    "finance-accounting": 59,
     "healthcare": 1,
     "hospitality-tourism": 5,
     "human-resource": 36,
     "legal-compliance": 23,
     "operations-logistics": 69,
-    "other": 91,
+    "other": 90,
     "product-project-business": 45,
     "qa-testing": 24,
-    "sales-marketing": 98,
+    "sales-marketing": 96,
     "software-engineering": 121,
     "ui-ux-design": 3
   },
@@ -53,11 +53,11 @@
     "digiratina-technology-solutions": 12,
     "digital-mobility-solutions-lanka-pickme": 8,
     "gapstars": 6,
-    "hayleys-group": 103,
+    "hayleys-group": 99,
     "ifs": 25,
     "insighture": 8,
     "kaleris": 1,
-    "keells": 37,
+    "keells": 35,
     "keells-food-products": 1,
     "lseg": 23,
     "mas-holdings": 148,
@@ -85,21 +85,21 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 115,
+    "intern": 114,
     "junior": 52,
     "lead": 59,
-    "manager": 106,
+    "manager": 105,
     "mid": 1,
     "principal": 17,
     "senior": 133,
     "trainee": 11,
-    "unspecified": 274
+    "unspecified": 270
   },
   "byIndustry": {
     "automotive": 2,
     "banking": 33,
     "consumer-goods-retail": 2,
-    "diversified": 156,
+    "diversified": 150,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
     "technology": 525,
