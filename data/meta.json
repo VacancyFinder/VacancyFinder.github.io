@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-17T05:50:41.643Z",
-  "runDurationMs": 253341,
+  "generatedAt": "2026-12-17T08:51:07.813Z",
+  "runDurationMs": 75862,
   "totals": {
-    "open": 766,
+    "open": 767,
     "companiesWithJobs": 54,
     "targets": 55,
-    "targetsOk": 50
+    "targetsOk": 51
   },
   "byField": {
     "admin-customer-service": 31,
     "banking-insurance": 36,
-    "cloud-devops": 61,
-    "cybersecurity": 24,
+    "cloud-devops": 62,
+    "cybersecurity": 23,
     "data-ai-ml": 77,
-    "digital-graphics": 7,
-    "engineering-manufacturing": 69,
+    "digital-graphics": 8,
+    "engineering-manufacturing": 68,
     "finance-accounting": 63,
     "healthcare": 1,
     "hospitality-tourism": 5,
     "human-resource": 36,
     "legal-compliance": 23,
     "operations-logistics": 69,
-    "other": 89,
+    "other": 88,
     "product-project-business": 44,
-    "qa-testing": 25,
+    "qa-testing": 26,
     "sales-marketing": 97,
-    "software-engineering": 120,
+    "software-engineering": 121,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -60,12 +60,12 @@
     "keells": 37,
     "keells-food-products": 1,
     "lseg": 23,
-    "mas-holdings": 147,
-    "millenniumit-esp": 40,
+    "mas-holdings": 146,
+    "millenniumit-esp": 39,
     "nagarro": 1,
     "national-development-bank": 32,
     "octave": 7,
-    "orysys": 11,
+    "orysys": 12,
     "pearson": 7,
     "petdesk": 1,
     "platned": 9,
@@ -73,7 +73,7 @@
     "senzmate": 24,
     "sri-lanka-telecom": 1,
     "surge-global": 36,
-    "sysco-labs": 42,
+    "sysco-labs": 44,
     "tekgeeks": 3,
     "tgt-global": 1,
     "vallibel-one": 1,
@@ -85,15 +85,15 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 115,
-    "junior": 54,
+    "intern": 113,
+    "junior": 53,
     "lead": 59,
     "manager": 106,
     "mid": 1,
     "principal": 17,
-    "senior": 131,
+    "senior": 133,
     "trainee": 11,
-    "unspecified": 272
+    "unspecified": 274
   },
   "byIndustry": {
     "automotive": 2,
@@ -102,7 +102,7 @@
     "diversified": 155,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 524,
+    "technology": 525,
     "telecommunications": 28
   }
 }
