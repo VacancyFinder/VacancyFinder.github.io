@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T23:55:03.390Z",
-  "runDurationMs": 203135,
+  "generatedAt": "2026-12-17T02:49:54.494Z",
+  "runDurationMs": 82644,
   "totals": {
-    "open": 756,
+    "open": 758,
     "companiesWithJobs": 54,
     "targets": 55,
-    "targetsOk": 53
+    "targetsOk": 51
   },
   "byField": {
     "admin-customer-service": 30,
@@ -24,7 +24,7 @@
     "other": 85,
     "product-project-business": 43,
     "qa-testing": 24,
-    "sales-marketing": 95,
+    "sales-marketing": 97,
     "software-engineering": 121,
     "ui-ux-design": 3
   },
@@ -53,14 +53,14 @@
     "digiratina-technology-solutions": 12,
     "digital-mobility-solutions-lanka-pickme": 8,
     "gapstars": 6,
-    "hayleys-group": 96,
+    "hayleys-group": 97,
     "ifs": 25,
     "insighture": 8,
     "kaleris": 1,
     "keells": 37,
     "keells-food-products": 1,
     "lseg": 24,
-    "mas-holdings": 142,
+    "mas-holdings": 143,
     "millenniumit-esp": 40,
     "nagarro": 1,
     "national-development-bank": 32,
@@ -93,16 +93,16 @@
     "principal": 17,
     "senior": 128,
     "trainee": 11,
-    "unspecified": 269
+    "unspecified": 271
   },
   "byIndustry": {
     "automotive": 3,
     "banking": 33,
     "consumer-goods-retail": 2,
-    "diversified": 149,
+    "diversified": 150,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 519,
+    "technology": 520,
     "telecommunications": 28
   }
 }
