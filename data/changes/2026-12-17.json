@@ -860,5 +860,48 @@
         "url": "https://app.mihcm.com/CareerPortal/Careers?q=w3AftNHht3c1v3Zb5ip9vw%3D%3D&lang=En#job-vacant-1983673"
       }
     ]
+  },
+  {
+    "at": "2026-12-17T14:52:09.126Z",
+    "added": [
+      {
+        "id": "8cc71cdadd785ac6163819de0f2e8d8fe5686541",
+        "title": "Intern - Design",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18770"
+      },
+      {
+        "id": "943ed0a28165fda154920d92f7cec15680ec2325",
+        "title": "Intern - Research (Intellectual Property)",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20043"
+      },
+      {
+        "id": "1c77591eb90945d212b1971688c3bb0ff8217161",
+        "title": "Intern - Marketing",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/14478"
+      },
+      {
+        "id": "2bc8bfded48680a1718c9085d25126bc9eb2d478",
+        "title": "Intern - Merchandising",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22304"
+      }
+    ],
+    "closed": [
+      {
+        "id": "873af0f6cd18cc793dee09930b1e4e147873c83a",
+        "title": "Senior Software Engineer",
+        "company": "sysco-labs",
+        "url": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Senior-Software-Engineer_R279311"
+      },
+      {
+        "id": "efc9269ed8fd36951e26c4178c5319faba39018b",
+        "title": "Intern - Finance",
+        "company": "axiata-digital-labs",
+        "url": "https://www.careers-page.com/axonect/job/X98R637R"
+      }
+    ]
   }
 ]

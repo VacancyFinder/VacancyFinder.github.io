@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T11:51:38.100Z",
-  "runDurationMs": 215357,
+  "generatedAt": "2026-12-17T14:52:09.126Z",
+  "runDurationMs": 208270,
   "totals": {
-    "open": 769,
+    "open": 771,
     "companiesWithJobs": 54,
     "targets": 55,
     "targetsOk": 52
@@ -15,17 +15,17 @@
     "data-ai-ml": 77,
     "digital-graphics": 8,
     "engineering-manufacturing": 68,
-    "finance-accounting": 63,
+    "finance-accounting": 62,
     "healthcare": 1,
     "hospitality-tourism": 5,
     "human-resource": 36,
     "legal-compliance": 23,
     "operations-logistics": 70,
-    "other": 88,
+    "other": 90,
     "product-project-business": 45,
     "qa-testing": 24,
-    "sales-marketing": 97,
-    "software-engineering": 122,
+    "sales-marketing": 99,
+    "software-engineering": 121,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -33,7 +33,7 @@
     "abans-finance": 7,
     "allion-technologies": 1,
     "amazoft": 6,
-    "axiata-digital-labs": 23,
+    "axiata-digital-labs": 22,
     "bank-of-ceylon": 1,
     "beespoint": 3,
     "brownsgroup": 14,
@@ -60,7 +60,7 @@
     "keells": 37,
     "keells-food-products": 1,
     "lseg": 23,
-    "mas-holdings": 147,
+    "mas-holdings": 151,
     "millenniumit-esp": 39,
     "nagarro": 1,
     "national-development-bank": 32,
@@ -73,7 +73,7 @@
     "senzmate": 24,
     "sri-lanka-telecom": 1,
     "surge-global": 36,
-    "sysco-labs": 43,
+    "sysco-labs": 42,
     "tekgeeks": 3,
     "tgt-global": 2,
     "vallibel-one": 1,
@@ -85,13 +85,13 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 112,
+    "intern": 115,
     "junior": 52,
     "lead": 59,
     "manager": 107,
     "mid": 1,
     "principal": 17,
-    "senior": 135,
+    "senior": 134,
     "trainee": 11,
     "unspecified": 275
   },
@@ -102,7 +102,7 @@
     "diversified": 156,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 526,
+    "technology": 528,
     "telecommunications": 28
   }
 }
