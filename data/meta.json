@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-18T14:56:36.275Z",
-  "runDurationMs": 243791,
+  "generatedAt": "2026-12-18T17:57:10.142Z",
+  "runDurationMs": 257656,
   "totals": {
-    "open": 760,
+    "open": 776,
     "companiesWithJobs": 54,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 53
   },
   "byField": {
-    "admin-customer-service": 29,
-    "banking-insurance": 25,
+    "admin-customer-service": 30,
+    "banking-insurance": 36,
     "cloud-devops": 64,
     "cybersecurity": 23,
-    "data-ai-ml": 79,
+    "data-ai-ml": 80,
     "digital-graphics": 9,
     "engineering-manufacturing": 70,
-    "finance-accounting": 58,
+    "finance-accounting": 60,
     "healthcare": 1,
     "hospitality-tourism": 5,
-    "human-resource": 35,
-    "legal-compliance": 20,
-    "operations-logistics": 72,
-    "other": 87,
+    "human-resource": 36,
+    "legal-compliance": 21,
+    "operations-logistics": 73,
+    "other": 89,
     "product-project-business": 45,
     "qa-testing": 24,
-    "sales-marketing": 101,
-    "software-engineering": 122,
+    "sales-marketing": 102,
+    "software-engineering": 121,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -43,7 +43,7 @@
     "cargillsceylon": 1,
     "citizens-development-business-finance": 10,
     "cms": 4,
-    "codimite": 13,
+    "codimite": 14,
     "creately": 2,
     "creative-software": 1,
     "deloitte-sri-lanka": 17,
@@ -63,7 +63,7 @@
     "mas-holdings": 147,
     "millenniumit-esp": 41,
     "nagarro": 1,
-    "national-development-bank": 21,
+    "national-development-bank": 36,
     "octave": 7,
     "orysys": 14,
     "pearson": 7,
@@ -85,24 +85,24 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 118,
-    "junior": 47,
+    "intern": 119,
+    "junior": 49,
     "lead": 59,
-    "manager": 104,
+    "manager": 110,
     "mid": 1,
     "principal": 17,
-    "senior": 130,
+    "senior": 131,
     "trainee": 11,
-    "unspecified": 273
+    "unspecified": 279
   },
   "byIndustry": {
     "automotive": 2,
-    "banking": 22,
+    "banking": 37,
     "consumer-goods-retail": 2,
     "diversified": 158,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 527,
+    "technology": 528,
     "telecommunications": 27
   }
 }
