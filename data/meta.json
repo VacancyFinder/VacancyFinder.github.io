@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-18T17:57:10.142Z",
-  "runDurationMs": 257656,
+  "generatedAt": "2026-12-18T20:57:49.410Z",
+  "runDurationMs": 210489,
   "totals": {
-    "open": 776,
+    "open": 775,
     "companiesWithJobs": 54,
     "targets": 55,
-    "targetsOk": 53
+    "targetsOk": 51
   },
   "byField": {
     "admin-customer-service": 30,
-    "banking-insurance": 36,
-    "cloud-devops": 64,
+    "banking-insurance": 35,
+    "cloud-devops": 63,
     "cybersecurity": 23,
-    "data-ai-ml": 80,
+    "data-ai-ml": 79,
     "digital-graphics": 9,
     "engineering-manufacturing": 70,
-    "finance-accounting": 60,
+    "finance-accounting": 61,
     "healthcare": 1,
     "hospitality-tourism": 5,
     "human-resource": 36,
@@ -25,7 +25,7 @@
     "product-project-business": 45,
     "qa-testing": 24,
     "sales-marketing": 102,
-    "software-engineering": 121,
+    "software-engineering": 120,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -60,10 +60,10 @@
     "keells": 35,
     "keells-food-products": 1,
     "lseg": 23,
-    "mas-holdings": 147,
+    "mas-holdings": 148,
     "millenniumit-esp": 41,
     "nagarro": 1,
-    "national-development-bank": 36,
+    "national-development-bank": 35,
     "octave": 7,
     "orysys": 14,
     "pearson": 7,
@@ -79,7 +79,7 @@
     "vallibel-one": 1,
     "vitalhub": 5,
     "wso2": 5,
-    "xeynergy": 4,
+    "xeynergy": 3,
     "xitricon": 2,
     "zillione": 3,
     "zyner-io": 6
@@ -88,16 +88,16 @@
     "intern": 119,
     "junior": 49,
     "lead": 59,
-    "manager": 110,
+    "manager": 109,
     "mid": 1,
     "principal": 17,
-    "senior": 131,
+    "senior": 130,
     "trainee": 11,
-    "unspecified": 279
+    "unspecified": 280
   },
   "byIndustry": {
     "automotive": 2,
-    "banking": 37,
+    "banking": 36,
     "consumer-goods-retail": 2,
     "diversified": 158,
     "financial-services": 21,
