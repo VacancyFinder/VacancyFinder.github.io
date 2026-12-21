@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-21T03:09:35.833Z",
-  "runDurationMs": 247614,
+  "generatedAt": "2026-12-21T06:10:25.985Z",
+  "runDurationMs": 76450,
   "totals": {
-    "open": 750,
+    "open": 755,
     "companiesWithJobs": 53,
     "targets": 55,
-    "targetsOk": 52
+    "targetsOk": 51
   },
   "byField": {
-    "admin-customer-service": 29,
+    "admin-customer-service": 30,
     "banking-insurance": 32,
     "cloud-devops": 63,
     "cybersecurity": 23,
-    "data-ai-ml": 79,
+    "data-ai-ml": 80,
     "digital-graphics": 9,
     "engineering-manufacturing": 65,
     "finance-accounting": 57,
     "healthcare": 1,
     "hospitality-tourism": 4,
-    "human-resource": 35,
+    "human-resource": 37,
     "legal-compliance": 21,
-    "operations-logistics": 73,
+    "operations-logistics": 74,
     "other": 79,
-    "product-project-business": 46,
+    "product-project-business": 47,
     "qa-testing": 23,
-    "sales-marketing": 98,
-    "software-engineering": 120,
+    "sales-marketing": 99,
+    "software-engineering": 121,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -42,7 +42,7 @@
     "cargillsceylon": 1,
     "citizens-development-business-finance": 10,
     "cms": 4,
-    "codimite": 14,
+    "codimite": 15,
     "creately": 2,
     "creative-software": 1,
     "deloitte-sri-lanka": 17,
@@ -56,10 +56,10 @@
     "ifs": 25,
     "insighture": 8,
     "kaleris": 1,
-    "keells": 30,
+    "keells": 31,
     "keells-food-products": 1,
     "lseg": 22,
-    "mas-holdings": 139,
+    "mas-holdings": 142,
     "millenniumit-esp": 41,
     "nagarro": 1,
     "national-development-bank": 32,
@@ -84,24 +84,24 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 112,
+    "intern": 114,
     "junior": 49,
     "lead": 58,
     "manager": 103,
     "mid": 1,
     "principal": 17,
-    "senior": 126,
+    "senior": 128,
     "trainee": 11,
-    "unspecified": 273
+    "unspecified": 274
   },
   "byIndustry": {
     "automotive": 2,
     "banking": 33,
     "consumer-goods-retail": 2,
-    "diversified": 147,
+    "diversified": 148,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 517,
+    "technology": 521,
     "telecommunications": 27
   }
 }
