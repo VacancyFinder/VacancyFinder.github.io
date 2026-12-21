@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T18:13:19.757Z",
-  "runDurationMs": 75506,
+  "generatedAt": "2026-12-21T21:13:53.279Z",
+  "runDurationMs": 264943,
   "totals": {
-    "open": 768,
+    "open": 767,
     "companiesWithJobs": 53,
     "targets": 55,
     "targetsOk": 51
@@ -21,7 +21,7 @@
     "human-resource": 38,
     "legal-compliance": 21,
     "operations-logistics": 74,
-    "other": 81,
+    "other": 80,
     "product-project-business": 49,
     "qa-testing": 23,
     "sales-marketing": 100,
@@ -59,7 +59,7 @@
     "keells": 32,
     "keells-food-products": 1,
     "lseg": 24,
-    "mas-holdings": 147,
+    "mas-holdings": 146,
     "millenniumit-esp": 41,
     "nagarro": 1,
     "national-development-bank": 38,
@@ -84,7 +84,7 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 117,
+    "intern": 116,
     "junior": 50,
     "lead": 58,
     "manager": 106,
@@ -101,7 +101,7 @@
     "diversified": 149,
     "financial-services": 21,
     "food-beverage-tobacco": 1,
-    "technology": 527,
+    "technology": 526,
     "telecommunications": 27
   }
 }
