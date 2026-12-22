@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T21:13:53.279Z",
-  "runDurationMs": 264943,
+  "generatedAt": "2026-12-22T00:14:28.733Z",
+  "runDurationMs": 280514,
   "totals": {
-    "open": 767,
-    "companiesWithJobs": 53,
+    "open": 762,
+    "companiesWithJobs": 52,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 50
   },
   "byField": {
-    "admin-customer-service": 33,
+    "admin-customer-service": 32,
     "banking-insurance": 36,
     "cloud-devops": 62,
     "cybersecurity": 23,
@@ -16,16 +16,15 @@
     "digital-graphics": 9,
     "engineering-manufacturing": 66,
     "finance-accounting": 60,
-    "healthcare": 1,
-    "hospitality-tourism": 4,
-    "human-resource": 38,
+    "hospitality-tourism": 3,
+    "human-resource": 37,
     "legal-compliance": 21,
-    "operations-logistics": 74,
+    "operations-logistics": 73,
     "other": 80,
     "product-project-business": 49,
     "qa-testing": 23,
-    "sales-marketing": 100,
-    "software-engineering": 118,
+    "sales-marketing": 99,
+    "software-engineering": 117,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -47,19 +46,18 @@
     "creative-software": 1,
     "deloitte-sri-lanka": 17,
     "dialog": 4,
-    "dialog-axiata": 26,
+    "dialog-axiata": 25,
     "diesel-and-motor-engineering": 2,
     "digiratina-technology-solutions": 13,
     "digital-mobility-solutions-lanka-pickme": 8,
     "gapstars": 6,
-    "hayleys-group": 101,
+    "hayleys-group": 100,
     "ifs": 25,
     "insighture": 8,
     "kaleris": 1,
     "keells": 32,
-    "keells-food-products": 1,
-    "lseg": 24,
-    "mas-holdings": 146,
+    "lseg": 23,
+    "mas-holdings": 145,
     "millenniumit-esp": 41,
     "nagarro": 1,
     "national-development-bank": 38,
@@ -84,24 +82,23 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 116,
+    "intern": 115,
     "junior": 50,
     "lead": 58,
     "manager": 106,
     "mid": 1,
     "principal": 17,
-    "senior": 127,
+    "senior": 126,
     "trainee": 11,
-    "unspecified": 281
+    "unspecified": 278
   },
   "byIndustry": {
     "automotive": 2,
     "banking": 39,
     "consumer-goods-retail": 2,
-    "diversified": 149,
+    "diversified": 148,
     "financial-services": 21,
-    "food-beverage-tobacco": 1,
-    "technology": 526,
-    "telecommunications": 27
+    "technology": 524,
+    "telecommunications": 26
   }
 }
