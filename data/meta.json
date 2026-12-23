@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-23T18:24:05.039Z",
-  "runDurationMs": 76421,
+  "generatedAt": "2026-12-23T21:24:40.693Z",
+  "runDurationMs": 248495,
   "totals": {
-    "open": 725,
+    "open": 712,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 33,
-    "banking-insurance": 28,
+    "banking-insurance": 19,
     "cloud-devops": 65,
     "cybersecurity": 24,
-    "data-ai-ml": 76,
+    "data-ai-ml": 75,
     "digital-graphics": 9,
     "engineering-manufacturing": 60,
-    "finance-accounting": 59,
-    "hospitality-tourism": 4,
-    "human-resource": 34,
+    "finance-accounting": 58,
+    "hospitality-tourism": 5,
+    "human-resource": 33,
     "legal-compliance": 18,
     "operations-logistics": 70,
-    "other": 72,
-    "product-project-business": 49,
+    "other": 71,
+    "product-project-business": 48,
     "qa-testing": 23,
-    "sales-marketing": 90,
+    "sales-marketing": 88,
     "software-engineering": 118,
     "ui-ux-design": 3
   },
@@ -55,11 +55,11 @@
     "insighture": 8,
     "kaleris": 1,
     "keells": 31,
-    "lseg": 23,
+    "lseg": 24,
     "mas-holdings": 138,
     "millenniumit-esp": 41,
     "nagarro": 1,
-    "national-development-bank": 28,
+    "national-development-bank": 14,
     "octave": 7,
     "orysys": 15,
     "pearson": 7,
@@ -81,23 +81,23 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 112,
-    "junior": 46,
+    "intern": 111,
+    "junior": 44,
     "lead": 60,
-    "manager": 93,
+    "manager": 88,
     "mid": 1,
     "principal": 17,
-    "senior": 120,
+    "senior": 121,
     "trainee": 11,
-    "unspecified": 265
+    "unspecified": 259
   },
   "byIndustry": {
     "automotive": 2,
-    "banking": 29,
+    "banking": 15,
     "consumer-goods-retail": 2,
     "diversified": 128,
     "financial-services": 21,
-    "technology": 517,
+    "technology": 518,
     "telecommunications": 26
   }
 }
