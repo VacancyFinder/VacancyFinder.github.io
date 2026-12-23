@@ -155,5 +155,65 @@
         "url": "https://emdm.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_23001/job/2689"
       }
     ]
+  },
+  {
+    "at": "2026-12-23T03:20:15.374Z",
+    "added": [],
+    "closed": [
+      {
+        "id": "16957cfe794900c38ba7c7ca4fd63fce1ec1e5d9",
+        "title": "Counsellor",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22185"
+      },
+      {
+        "id": "45732c4ed43cdfc5537d1cb7af33350dc64f2d25",
+        "title": "Counsellor",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22184"
+      },
+      {
+        "id": "674892a68a086611351150ec585d17d1cb0f9d16",
+        "title": "Counsellor",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22187"
+      },
+      {
+        "id": "d0353569f7f5e5bb9ec36e60347d2c36507ab039",
+        "title": "Counsellor",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22190"
+      },
+      {
+        "id": "dce54c0a639bf236ac232d740c621cf429cc3d0f",
+        "title": "Counsellor",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22188"
+      },
+      {
+        "id": "007b57aacf3859f2a6dcfe1584c8ecbbdba62ecf",
+        "title": "Assistant Manager - Talent Attraction",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22451"
+      },
+      {
+        "id": "22fc575d8ddf7e771c40ada8a3e18d2504010f9c",
+        "title": "Executive - Yarn Technologist",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22399"
+      },
+      {
+        "id": "eed0c4e2f7737d48bebe5cb89cd5519b576496ca",
+        "title": "Senior Executive - Development Merchandising",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21993"
+      },
+      {
+        "id": "70907bc636e0fc14f6f43c694cf73b2cdd65dfd6",
+        "title": "Senior Executive - Human Resources",
+        "company": "mas-holdings",
+        "url": "https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22222"
+      }
+    ]
   }
 ]
