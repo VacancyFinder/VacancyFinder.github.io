@@ -1,21 +1,22 @@
 {
-  "generatedAt": "2026-12-24T03:25:47.052Z",
-  "runDurationMs": 71301,
+  "generatedAt": "2026-12-24T06:26:44.315Z",
+  "runDurationMs": 77488,
   "totals": {
-    "open": 704,
+    "open": 708,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 50
   },
   "byField": {
     "admin-customer-service": 34,
     "banking-insurance": 26,
-    "cloud-devops": 65,
+    "cloud-devops": 66,
     "cybersecurity": 24,
-    "data-ai-ml": 76,
+    "data-ai-ml": 78,
     "digital-graphics": 9,
-    "engineering-manufacturing": 57,
+    "engineering-manufacturing": 58,
     "finance-accounting": 57,
+    "healthcare": 1,
     "hospitality-tourism": 5,
     "human-resource": 31,
     "legal-compliance": 18,
@@ -23,8 +24,8 @@
     "other": 66,
     "product-project-business": 48,
     "qa-testing": 23,
-    "sales-marketing": 86,
-    "software-engineering": 118,
+    "sales-marketing": 87,
+    "software-engineering": 119,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -49,8 +50,8 @@
     "diesel-and-motor-engineering": 2,
     "digiratina-technology-solutions": 13,
     "digital-mobility-solutions-lanka-pickme": 8,
-    "gapstars": 5,
-    "hayleys-group": 93,
+    "gapstars": 7,
+    "hayleys-group": 94,
     "ifs": 23,
     "insighture": 8,
     "kaleris": 1,
@@ -59,7 +60,7 @@
     "mas-holdings": 123,
     "millenniumit-esp": 41,
     "nagarro": 1,
-    "national-development-bank": 24,
+    "national-development-bank": 25,
     "octave": 7,
     "orysys": 15,
     "pearson": 7,
@@ -84,20 +85,20 @@
     "intern": 109,
     "junior": 42,
     "lead": 60,
-    "manager": 90,
+    "manager": 91,
     "mid": 1,
-    "principal": 17,
+    "principal": 19,
     "senior": 115,
     "trainee": 11,
-    "unspecified": 259
+    "unspecified": 260
   },
   "byIndustry": {
     "automotive": 2,
-    "banking": 25,
+    "banking": 26,
     "consumer-goods-retail": 2,
-    "diversified": 126,
+    "diversified": 127,
     "financial-services": 21,
-    "technology": 502,
+    "technology": 504,
     "telecommunications": 26
   }
 }
