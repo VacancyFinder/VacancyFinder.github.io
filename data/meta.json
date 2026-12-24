@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T09:27:19.197Z",
-  "runDurationMs": 80771,
+  "generatedAt": "2026-12-24T12:27:48.724Z",
+  "runDurationMs": 219066,
   "totals": {
     "open": 709,
     "companiesWithJobs": 51,
@@ -25,7 +25,7 @@
     "product-project-business": 48,
     "qa-testing": 23,
     "sales-marketing": 88,
-    "software-engineering": 120,
+    "software-engineering": 119,
     "ui-ux-design": 3
   },
   "byCompany": {
