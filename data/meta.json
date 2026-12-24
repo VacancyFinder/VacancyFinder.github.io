@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T12:27:48.724Z",
-  "runDurationMs": 219066,
+  "generatedAt": "2026-12-24T15:28:24.787Z",
+  "runDurationMs": 227226,
   "totals": {
-    "open": 709,
+    "open": 707,
     "companiesWithJobs": 51,
     "targets": 55,
     "targetsOk": 52
@@ -10,7 +10,7 @@
   "byField": {
     "admin-customer-service": 34,
     "banking-insurance": 26,
-    "cloud-devops": 65,
+    "cloud-devops": 66,
     "cybersecurity": 24,
     "data-ai-ml": 77,
     "digital-graphics": 9,
@@ -19,13 +19,13 @@
     "healthcare": 1,
     "hospitality-tourism": 5,
     "human-resource": 31,
-    "legal-compliance": 18,
-    "operations-logistics": 71,
-    "other": 66,
+    "legal-compliance": 17,
+    "operations-logistics": 70,
+    "other": 65,
     "product-project-business": 48,
-    "qa-testing": 23,
+    "qa-testing": 22,
     "sales-marketing": 88,
-    "software-engineering": 119,
+    "software-engineering": 120,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -56,7 +56,7 @@
     "insighture": 8,
     "kaleris": 1,
     "keells": 31,
-    "lseg": 23,
+    "lseg": 22,
     "mas-holdings": 123,
     "millenniumit-esp": 41,
     "nagarro": 1,
@@ -70,7 +70,7 @@
     "senzmate": 24,
     "sri-lanka-telecom": 1,
     "surge-global": 35,
-    "sysco-labs": 42,
+    "sysco-labs": 41,
     "tekgeeks": 3,
     "tgt-global": 2,
     "vallibel-one": 1,
@@ -90,7 +90,7 @@
     "principal": 19,
     "senior": 114,
     "trainee": 11,
-    "unspecified": 260
+    "unspecified": 258
   },
   "byIndustry": {
     "automotive": 2,
@@ -98,7 +98,7 @@
     "consumer-goods-retail": 2,
     "diversified": 128,
     "financial-services": 21,
-    "technology": 503,
+    "technology": 501,
     "telecommunications": 26
   }
 }
