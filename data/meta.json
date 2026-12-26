@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T18:39:24.540Z",
-  "runDurationMs": 73882,
+  "generatedAt": "2026-12-26T21:40:02.881Z",
+  "runDurationMs": 74192,
   "totals": {
-    "open": 691,
+    "open": 690,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 52
+    "targetsOk": 51
   },
   "byField": {
     "admin-customer-service": 34,
@@ -21,7 +21,7 @@
     "human-resource": 30,
     "legal-compliance": 17,
     "operations-logistics": 67,
-    "other": 61,
+    "other": 60,
     "product-project-business": 49,
     "qa-testing": 22,
     "sales-marketing": 84,
@@ -55,7 +55,7 @@
     "ifs": 22,
     "insighture": 8,
     "kaleris": 1,
-    "keells": 26,
+    "keells": 25,
     "lseg": 22,
     "mas-holdings": 119,
     "millenniumit-esp": 41,
@@ -90,13 +90,13 @@
     "principal": 18,
     "senior": 114,
     "trainee": 11,
-    "unspecified": 250
+    "unspecified": 249
   },
   "byIndustry": {
     "automotive": 2,
     "banking": 25,
     "consumer-goods-retail": 2,
-    "diversified": 118,
+    "diversified": 117,
     "financial-services": 21,
     "technology": 497,
     "telecommunications": 26
