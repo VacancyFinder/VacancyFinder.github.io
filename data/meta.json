@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-28T09:47:45.533Z",
-  "runDurationMs": 198742,
+  "generatedAt": "2026-12-28T12:48:31.901Z",
+  "runDurationMs": 204065,
   "totals": {
-    "open": 705,
+    "open": 707,
     "companiesWithJobs": 52,
     "targets": 55,
-    "targetsOk": 54
+    "targetsOk": 53
   },
   "byField": {
     "admin-customer-service": 35,
-    "banking-insurance": 27,
-    "cloud-devops": 61,
+    "banking-insurance": 28,
+    "cloud-devops": 63,
     "cybersecurity": 24,
     "data-ai-ml": 74,
     "digital-graphics": 9,
-    "engineering-manufacturing": 64,
-    "finance-accounting": 51,
+    "engineering-manufacturing": 65,
+    "finance-accounting": 50,
     "healthcare": 1,
     "hospitality-tourism": 5,
-    "human-resource": 31,
+    "human-resource": 33,
     "legal-compliance": 19,
-    "operations-logistics": 66,
-    "other": 67,
-    "product-project-business": 49,
+    "operations-logistics": 67,
+    "other": 65,
+    "product-project-business": 47,
     "qa-testing": 21,
-    "sales-marketing": 88,
-    "software-engineering": 116,
+    "sales-marketing": 89,
+    "software-engineering": 117,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -51,12 +51,12 @@
     "diesel-and-motor-engineering": 2,
     "digiratina-technology-solutions": 13,
     "digital-mobility-solutions-lanka-pickme": 8,
-    "gapstars": 7,
-    "hayleys-group": 88,
+    "gapstars": 6,
+    "hayleys-group": 89,
     "ifs": 22,
     "insighture": 8,
     "kaleris": 1,
-    "keells": 22,
+    "keells": 24,
     "lseg": 22,
     "mas-holdings": 125,
     "millenniumit-esp": 41,
@@ -83,23 +83,23 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 106,
+    "intern": 107,
     "junior": 44,
     "lead": 60,
-    "manager": 91,
+    "manager": 90,
     "mid": 1,
     "principal": 18,
-    "senior": 120,
+    "senior": 119,
     "trainee": 11,
-    "unspecified": 254
+    "unspecified": 257
   },
   "byIndustry": {
     "automotive": 2,
     "banking": 27,
     "consumer-goods-retail": 2,
-    "diversified": 126,
+    "diversified": 129,
     "financial-services": 21,
-    "technology": 501,
+    "technology": 500,
     "telecommunications": 26
   }
 }
