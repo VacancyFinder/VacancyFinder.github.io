@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T12:48:31.901Z",
-  "runDurationMs": 204065,
+  "generatedAt": "2026-12-28T15:49:21.282Z",
+  "runDurationMs": 73542,
   "totals": {
-    "open": 707,
+    "open": 706,
     "companiesWithJobs": 52,
     "targets": 55,
-    "targetsOk": 53
+    "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 35,
@@ -14,7 +14,7 @@
     "cybersecurity": 24,
     "data-ai-ml": 74,
     "digital-graphics": 9,
-    "engineering-manufacturing": 65,
+    "engineering-manufacturing": 66,
     "finance-accounting": 50,
     "healthcare": 1,
     "hospitality-tourism": 5,
@@ -24,7 +24,7 @@
     "other": 65,
     "product-project-business": 47,
     "qa-testing": 21,
-    "sales-marketing": 89,
+    "sales-marketing": 88,
     "software-engineering": 117,
     "ui-ux-design": 3
   },
@@ -52,13 +52,13 @@
     "digiratina-technology-solutions": 13,
     "digital-mobility-solutions-lanka-pickme": 8,
     "gapstars": 6,
-    "hayleys-group": 89,
+    "hayleys-group": 90,
     "ifs": 22,
     "insighture": 8,
     "kaleris": 1,
     "keells": 24,
     "lseg": 22,
-    "mas-holdings": 125,
+    "mas-holdings": 123,
     "millenniumit-esp": 41,
     "nagarro": 1,
     "national-development-bank": 26,
@@ -83,7 +83,7 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 107,
+    "intern": 106,
     "junior": 44,
     "lead": 60,
     "manager": 90,
@@ -97,9 +97,9 @@
     "automotive": 2,
     "banking": 27,
     "consumer-goods-retail": 2,
-    "diversified": 129,
+    "diversified": 130,
     "financial-services": 21,
-    "technology": 500,
+    "technology": 498,
     "telecommunications": 26
   }
 }
