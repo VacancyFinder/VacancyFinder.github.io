@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T12:53:41.691Z",
-  "runDurationMs": 216110,
+  "generatedAt": "2026-12-29T15:54:17.352Z",
+  "runDurationMs": 72511,
   "totals": {
-    "open": 711,
+    "open": 710,
     "companiesWithJobs": 51,
     "targets": 55,
     "targetsOk": 53
@@ -14,14 +14,14 @@
     "cybersecurity": 24,
     "data-ai-ml": 75,
     "digital-graphics": 9,
-    "engineering-manufacturing": 65,
-    "finance-accounting": 53,
+    "engineering-manufacturing": 66,
+    "finance-accounting": 52,
     "healthcare": 2,
     "hospitality-tourism": 5,
-    "human-resource": 33,
+    "human-resource": 32,
     "legal-compliance": 19,
-    "operations-logistics": 65,
-    "other": 68,
+    "operations-logistics": 64,
+    "other": 67,
     "product-project-business": 47,
     "qa-testing": 21,
     "sales-marketing": 86,
@@ -42,7 +42,7 @@
     "cargillsceylon": 1,
     "citizens-development-business-finance": 10,
     "cms": 5,
-    "codimite": 15,
+    "codimite": 16,
     "creately": 2,
     "creative-software": 1,
     "deloitte-sri-lanka": 17,
@@ -52,12 +52,12 @@
     "digital-mobility-solutions-lanka-pickme": 8,
     "gapstars": 6,
     "hayleys-group": 93,
-    "ifs": 23,
+    "ifs": 22,
     "insighture": 8,
     "kaleris": 1,
     "keells": 23,
     "lseg": 23,
-    "mas-holdings": 124,
+    "mas-holdings": 123,
     "millenniumit-esp": 41,
     "nagarro": 1,
     "national-development-bank": 26,
@@ -82,22 +82,22 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 103,
-    "junior": 45,
+    "intern": 104,
+    "junior": 44,
     "lead": 60,
     "manager": 92,
     "mid": 1,
     "principal": 18,
     "senior": 118,
     "trainee": 11,
-    "unspecified": 263
+    "unspecified": 262
   },
   "byIndustry": {
     "banking": 27,
     "consumer-goods-retail": 2,
     "diversified": 132,
     "financial-services": 21,
-    "technology": 502,
+    "technology": 501,
     "telecommunications": 27
   }
 }
