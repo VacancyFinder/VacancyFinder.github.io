@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-30T09:57:57.010Z",
-  "runDurationMs": 77421,
+  "generatedAt": "2026-12-30T12:58:35.685Z",
+  "runDurationMs": 290416,
   "totals": {
-    "open": 706,
+    "open": 703,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 36,
     "banking-insurance": 26,
-    "cloud-devops": 62,
+    "cloud-devops": 61,
     "cybersecurity": 24,
     "data-ai-ml": 75,
     "digital-graphics": 8,
     "engineering-manufacturing": 64,
-    "finance-accounting": 51,
+    "finance-accounting": 50,
     "healthcare": 3,
     "hospitality-tourism": 6,
     "human-resource": 30,
     "legal-compliance": 18,
-    "operations-logistics": 65,
-    "other": 64,
-    "product-project-business": 45,
+    "operations-logistics": 62,
+    "other": 65,
+    "product-project-business": 46,
     "qa-testing": 22,
     "sales-marketing": 92,
-    "software-engineering": 118,
+    "software-engineering": 117,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -51,13 +51,13 @@
     "digiratina-technology-solutions": 13,
     "digital-mobility-solutions-lanka-pickme": 8,
     "gapstars": 6,
-    "hayleys-group": 90,
+    "hayleys-group": 91,
     "ifs": 22,
     "insighture": 8,
     "kaleris": 1,
-    "keells": 23,
+    "keells": 22,
     "lseg": 22,
-    "mas-holdings": 127,
+    "mas-holdings": 124,
     "millenniumit-esp": 41,
     "nagarro": 1,
     "national-development-bank": 22,
@@ -82,22 +82,22 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 111,
+    "intern": 112,
     "junior": 44,
     "lead": 60,
-    "manager": 89,
+    "manager": 88,
     "mid": 1,
     "principal": 18,
-    "senior": 118,
+    "senior": 119,
     "trainee": 11,
-    "unspecified": 254
+    "unspecified": 250
   },
   "byIndustry": {
     "banking": 23,
     "consumer-goods-retail": 2,
     "diversified": 129,
     "financial-services": 22,
-    "technology": 503,
+    "technology": 500,
     "telecommunications": 27
   }
 }
