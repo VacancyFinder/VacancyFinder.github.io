@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-31T12:56:10.239Z",
-  "runDurationMs": 195472,
+  "generatedAt": "2026-12-31T15:56:38.014Z",
+  "runDurationMs": 168917,
   "totals": {
-    "open": 675,
+    "open": 674,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 53
+    "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 32,
     "banking-insurance": 26,
-    "cloud-devops": 59,
+    "cloud-devops": 61,
     "cybersecurity": 24,
     "data-ai-ml": 73,
     "digital-graphics": 7,
     "engineering-manufacturing": 55,
-    "finance-accounting": 44,
+    "finance-accounting": 43,
     "healthcare": 3,
     "hospitality-tourism": 6,
-    "human-resource": 29,
+    "human-resource": 30,
     "legal-compliance": 19,
     "operations-logistics": 53,
-    "other": 67,
-    "product-project-business": 44,
+    "other": 65,
+    "product-project-business": 43,
     "qa-testing": 22,
     "sales-marketing": 92,
-    "software-engineering": 116,
+    "software-engineering": 117,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -55,9 +55,9 @@
     "ifs": 22,
     "insighture": 8,
     "kaleris": 1,
-    "keells": 19,
+    "keells": 20,
     "lseg": 20,
-    "mas-holdings": 124,
+    "mas-holdings": 122,
     "millenniumit-esp": 41,
     "nagarro": 1,
     "national-development-bank": 20,
@@ -85,19 +85,19 @@
     "intern": 106,
     "junior": 47,
     "lead": 60,
-    "manager": 83,
+    "manager": 84,
     "mid": 1,
     "principal": 18,
-    "senior": 120,
+    "senior": 119,
     "trainee": 11,
-    "unspecified": 229
+    "unspecified": 228
   },
   "byIndustry": {
     "banking": 21,
     "consumer-goods-retail": 2,
-    "diversified": 105,
+    "diversified": 106,
     "financial-services": 22,
-    "technology": 498,
+    "technology": 496,
     "telecommunications": 27
   }
 }
