@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T09:59:32.758Z",
-  "runDurationMs": 189444,
+  "generatedAt": "2027-01-01T12:59:58.706Z",
+  "runDurationMs": 222671,
   "totals": {
-    "open": 635,
+    "open": 639,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 50
+    "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 31,
-    "banking-insurance": 20,
+    "banking-insurance": 22,
     "cloud-devops": 55,
     "cybersecurity": 23,
     "data-ai-ml": 64,
@@ -22,10 +22,10 @@
     "legal-compliance": 15,
     "operations-logistics": 50,
     "other": 62,
-    "product-project-business": 42,
+    "product-project-business": 43,
     "qa-testing": 22,
     "sales-marketing": 88,
-    "software-engineering": 114,
+    "software-engineering": 115,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -60,7 +60,7 @@
     "mas-holdings": 122,
     "millenniumit-esp": 41,
     "nagarro": 1,
-    "national-development-bank": 16,
+    "national-development-bank": 18,
     "octave": 5,
     "orysys": 15,
     "pearson": 7,
@@ -70,7 +70,7 @@
     "senzmate": 24,
     "sri-lanka-telecom": 1,
     "surge-global": 33,
-    "sysco-labs": 45,
+    "sysco-labs": 47,
     "tekgeeks": 3,
     "tgt-global": 2,
     "vallibel-one": 1,
@@ -90,14 +90,14 @@
     "principal": 18,
     "senior": 115,
     "trainee": 11,
-    "unspecified": 218
+    "unspecified": 222
   },
   "byIndustry": {
-    "banking": 17,
+    "banking": 19,
     "consumer-goods-retail": 2,
     "diversified": 99,
     "financial-services": 19,
-    "technology": 493,
+    "technology": 495,
     "telecommunications": 5
   }
 }

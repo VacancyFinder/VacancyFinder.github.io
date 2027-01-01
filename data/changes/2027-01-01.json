@@ -446,5 +446,35 @@
         "url": "https://app.mihcm.com/CareerPortal/Careers?q=w3AftNHht3c1v3Zb5ip9vw%3D%3D&lang=En#job-vacant-1717509"
       }
     ]
+  },
+  {
+    "at": "2027-01-01T12:59:58.706Z",
+    "added": [
+      {
+        "id": "291d31f639afdd7281d1999748cda7f436138e07",
+        "title": "Elevate - Client Relationship Officer",
+        "company": "national-development-bank",
+        "url": "https://app.mihcm.com/CareerPortal/Careers?q=w3AftNHht3c1v3Zb5ip9vw%3D%3D&lang=En#job-vacant-10194487"
+      },
+      {
+        "id": "5bd158aee715e4414bc6064563e2a61195aef0a1",
+        "title": "Business Relationship Officer",
+        "company": "national-development-bank",
+        "url": "https://app.mihcm.com/CareerPortal/Careers?q=w3AftNHht3c1v3Zb5ip9vw%3D%3D&lang=En#job-vacant-10194557"
+      },
+      {
+        "id": "7eed5d400acc2c30dd22eb0906e2100ec516534a",
+        "title": "Business Analyst",
+        "company": "sysco-labs",
+        "url": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Business-Analyst_R279706"
+      },
+      {
+        "id": "cd724ab1d3bb15f6cf6018aa958c97f4091a8269",
+        "title": "Software Engineer",
+        "company": "sysco-labs",
+        "url": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Software-Engineer_R278813"
+      }
+    ],
+    "closed": []
   }
 ]
