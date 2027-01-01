@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T19:01:23.384Z",
-  "runDurationMs": 71905,
+  "generatedAt": "2027-01-01T22:01:53.089Z",
+  "runDurationMs": 76093,
   "totals": {
-    "open": 639,
+    "open": 631,
     "companiesWithJobs": 51,
     "targets": 55,
     "targetsOk": 51
@@ -15,13 +15,13 @@
     "data-ai-ml": 64,
     "digital-graphics": 6,
     "engineering-manufacturing": 54,
-    "finance-accounting": 43,
+    "finance-accounting": 37,
     "healthcare": 3,
     "hospitality-tourism": 6,
     "human-resource": 29,
     "legal-compliance": 15,
     "operations-logistics": 50,
-    "other": 62,
+    "other": 60,
     "product-project-business": 43,
     "qa-testing": 22,
     "sales-marketing": 88,
@@ -45,7 +45,7 @@
     "codimite": 15,
     "creately": 2,
     "creative-software": 1,
-    "deloitte-sri-lanka": 14,
+    "deloitte-sri-lanka": 9,
     "dialog": 1,
     "dialog-axiata": 4,
     "digiratina-technology-solutions": 13,
@@ -55,7 +55,7 @@
     "ifs": 22,
     "insighture": 8,
     "kaleris": 1,
-    "keells": 17,
+    "keells": 14,
     "lseg": 20,
     "mas-holdings": 122,
     "millenniumit-esp": 41,
@@ -83,21 +83,21 @@
   },
   "bySeniority": {
     "intern": 96,
-    "junior": 47,
+    "junior": 44,
     "lead": 58,
-    "manager": 71,
+    "manager": 68,
     "mid": 1,
     "principal": 18,
-    "senior": 115,
+    "senior": 114,
     "trainee": 11,
-    "unspecified": 222
+    "unspecified": 221
   },
   "byIndustry": {
     "banking": 19,
     "consumer-goods-retail": 2,
-    "diversified": 99,
+    "diversified": 96,
     "financial-services": 19,
-    "technology": 495,
+    "technology": 490,
     "telecommunications": 5
   }
 }
