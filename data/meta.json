@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T00:58:14.944Z",
-  "runDurationMs": 224250,
+  "generatedAt": "2027-01-01T03:58:41.139Z",
+  "runDurationMs": 205446,
   "totals": {
-    "open": 633,
+    "open": 630,
     "companiesWithJobs": 51,
     "targets": 55,
     "targetsOk": 52
@@ -10,22 +10,22 @@
   "byField": {
     "admin-customer-service": 30,
     "banking-insurance": 18,
-    "cloud-devops": 55,
+    "cloud-devops": 54,
     "cybersecurity": 23,
     "data-ai-ml": 64,
     "digital-graphics": 6,
-    "engineering-manufacturing": 55,
+    "engineering-manufacturing": 54,
     "finance-accounting": 43,
     "healthcare": 3,
     "hospitality-tourism": 6,
     "human-resource": 29,
     "legal-compliance": 15,
     "operations-logistics": 50,
-    "other": 62,
+    "other": 61,
     "product-project-business": 43,
     "qa-testing": 22,
     "sales-marketing": 87,
-    "software-engineering": 113,
+    "software-engineering": 114,
     "ui-ux-design": 3
   },
   "byCompany": {
@@ -35,7 +35,7 @@
     "amazoft": 6,
     "axiata-digital-labs": 23,
     "beespoint": 3,
-    "brownsgroup": 15,
+    "brownsgroup": 14,
     "cambio-software-engineering": 6,
     "cargills-bank": 1,
     "cargills-ceylon": 2,
@@ -57,7 +57,7 @@
     "kaleris": 1,
     "keells": 17,
     "lseg": 20,
-    "mas-holdings": 124,
+    "mas-holdings": 122,
     "millenniumit-esp": 41,
     "nagarro": 1,
     "national-development-bank": 14,
@@ -82,7 +82,7 @@
     "zyner-io": 6
   },
   "bySeniority": {
-    "intern": 97,
+    "intern": 96,
     "junior": 47,
     "lead": 57,
     "manager": 71,
@@ -90,14 +90,14 @@
     "principal": 17,
     "senior": 116,
     "trainee": 11,
-    "unspecified": 216
+    "unspecified": 214
   },
   "byIndustry": {
     "banking": 15,
     "consumer-goods-retail": 2,
-    "diversified": 99,
+    "diversified": 98,
     "financial-services": 19,
-    "technology": 493,
+    "technology": 491,
     "telecommunications": 5
   }
 }
