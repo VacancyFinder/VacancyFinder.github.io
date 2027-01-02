@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T07:03:19.777Z",
-  "runDurationMs": 112851,
+  "generatedAt": "2027-01-02T10:03:46.904Z",
+  "runDurationMs": 75237,
   "totals": {
     "open": 631,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 50
+    "targetsOk": 51
   },
   "byField": {
     "admin-customer-service": 31,
