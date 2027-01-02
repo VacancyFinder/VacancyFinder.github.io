@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-02T01:02:18.518Z",
-  "runDurationMs": 80274,
+  "generatedAt": "2027-01-02T04:02:55.588Z",
+  "runDurationMs": 252447,
   "totals": {
     "open": 631,
     "companiesWithJobs": 51,
     "targets": 55,
-    "targetsOk": 51
+    "targetsOk": 52
   },
   "byField": {
     "admin-customer-service": 31,
     "banking-insurance": 22,
-    "cloud-devops": 55,
+    "cloud-devops": 54,
     "cybersecurity": 23,
     "data-ai-ml": 64,
     "digital-graphics": 6,
@@ -21,7 +21,7 @@
     "human-resource": 29,
     "legal-compliance": 15,
     "operations-logistics": 50,
-    "other": 60,
+    "other": 61,
     "product-project-business": 43,
     "qa-testing": 22,
     "sales-marketing": 88,
